@@ -1,19 +1,63 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Explore student-athlete recruiting profiles and collegiate recruiting information.">
-<title>Sports Management | Athlete Recruiting</title>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sports Management | Be Seen. Get Recruited.</title>
+<meta name="description" content="Sports Management puts Class of 2027 basketball and baseball athletes in front of NCAA coaches and scouts. Open a recruiting profile.">
+<meta name="theme-color" content="#1f3bff"><meta property="og:title" content="Sports Management: Be seen. Get recruited."><meta property="og:type" content="website">
 <style>
-:root{color-scheme:dark;--bg:#0b1424;--panel:#162337;--gold:#d6b36a;--muted:#bac6d6}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#fff;font:16px/1.6 system-ui,sans-serif}main,header,footer{max-width:1100px;margin:auto;padding:28px 24px}header{display:flex;align-items:center;gap:16px;border-bottom:1px solid #344155}.mark{border:1px solid var(--gold);color:var(--gold);padding:10px;font-weight:800;letter-spacing:2px}.brand{font-weight:800;letter-spacing:2px;color:var(--gold)}.eyebrow{font-size:11px;letter-spacing:2px;color:var(--muted)}.hero{padding:55px 0 36px}h1{font-size:clamp(36px,6vw,68px);line-height:1.08;letter-spacing:-2px;margin:12px 0 20px}p{color:var(--muted);margin:8px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.athlete{background:var(--panel);border:1px solid #344155;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}.banner{height:155px;display:grid;place-items:center;background:radial-gradient(ellipse,#664027,#261d19)}.baseball{background:radial-gradient(ellipse,#36584c,#142923)}.banner svg{width:105px;height:105px}.content{padding:26px;display:flex;flex-direction:column;flex:1}.sport{color:var(--gold);font-size:12px;letter-spacing:2px;font-weight:700}h2{font-size:24px}h3{font-size:30px;line-height:1.15;margin:12px 0 4px}.height{font-size:32px;font-weight:800;margin:12px 0}.button{display:block;text-align:center;margin-top:24px;background:var(--gold);color:var(--bg);font-weight:800;text-decoration:none;padding:13px;border-radius:8px}.button:hover{background:#f0ce87}.button:focus-visible{outline:3px solid white;outline-offset:4px}footer{margin-top:30px;border-top:1px solid #344155;color:var(--muted);font-size:12px;text-align:center;letter-spacing:1px}@media(max-width:640px){.grid{grid-template-columns:1fr}.hero{padding-top:30px}header,main,footer{padding:20px}}
-</style>
-</head>
-<body>
-<header><div class="mark" aria-hidden="true">SM</div><div><div class="brand">SPORTS MANAGEMENT</div><div class="eyebrow">ATHLETE DEVELOPMENT &amp; RECRUITING</div></div></header>
-<main><section class="hero"><div class="sport">COLLEGIATE RECRUITING</div><h1>Talent. Potential.<br>Opportunity.</h1><p>Connecting student-athletes with collegiate coaches and recruiting opportunities.</p></section>
-<section aria-labelledby="featured"><h2 id="featured">Featured Athletes</h2><div class="grid">
-<article class="athlete"><div class="banner"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#c87834" stroke="#e4a269" stroke-width="2"/><g stroke="#442a1a" stroke-width="3" fill="none"><path d="M6 50H94 M50 6V94 M18 20Q60 50 18 80 M82 20Q40 50 82 80"/></g></svg></div><div class="content"><span class="sport">BASKETBALL · CLASS OF 2027</span><h3>Lenuel Narváez</h3><p>Power Forward / Center Prospect</p><div class="height">7′2″</div><p>Puerto Rico National Team experience</p><a class="button" href="./recruiting-profile_Lenuel_Narvaez.html" aria-label="View Lenuel Narváez recruiting profile">View Recruiting Profile →</a></div></article>
-<article class="athlete"><div class="banner baseball"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#ede9de" stroke="#fff" stroke-width="2"/><g fill="none" stroke="#a63a39" stroke-width="2.5"><path d="M24 15Q62 50 24 85 M76 15Q38 50 76 85" stroke-dasharray="4 3"/><path d="M20 18Q55 50 20 82 M80 18Q45 50 80 82"/></g></svg></div><div class="content"><span class="sport">BASEBALL · CLASS OF 2027</span><h3>Yanluis Avilés</h3><p>Left-Handed Pitcher</p><div class="height">6′2″</div><p>Class of 2027 Student-Athlete</p><a class="button" href="./Yanluis_Aviles_Baseball_2027.html" aria-label="View Yanluis Avilés recruiting profile">View Recruiting Profile →</a></div></article>
-</div></section></main><footer>SPORTS MANAGEMENT | COLLEGIATE RECRUITING</footer>
+:root{--blue:#1f3bff;--ink:#0a0f2c;--paper:#fff;--sun:#ffd23f}
+*{box-sizing:border-box;margin:0}
+body{background:var(--paper);color:var(--ink);font:1.05rem/1.6 "Helvetica Neue",Arial,sans-serif}
+.d{font-family:Impact,"Arial Narrow Bold","Franklin Gothic Condensed","Haettenschweiler",sans-serif;font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:.01em}
+a{color:inherit}:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--sun);color:#000;padding:.5rem 1rem;z-index:99}
+header{position:absolute;inset:0 0 auto 0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem;color:#fff}
+.brand{font-size:1.6rem;text-decoration:none}
+nav a{margin-left:1.25rem;text-decoration:none;font-weight:700}nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.hero{background:var(--blue);color:#fff;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:6rem 1.25rem 0;position:relative;overflow:hidden}
+.hero svg{position:absolute;right:-8%;top:8%;width:min(70vw,46rem);opacity:.22}
+.hero h1{font-size:clamp(4rem,17vw,15rem);position:relative}
+.hero h1 span{display:block;animation:slide .9s cubic-bezier(.2,.8,.2,1) both}.hero h1 span+span{animation-delay:.15s;color:var(--sun)}
+.hero p{max-width:34rem;margin:1.5rem 0 2rem;font-size:1.2rem;position:relative}
+@keyframes slide{from{transform:translateY(40%);opacity:0}}
+.ticker{background:var(--sun);color:var(--ink);overflow:hidden;white-space:nowrap;border-block:3px solid var(--ink)}
+.ticker div{display:inline-block;padding:.5rem 0;font-size:1.5rem;animation:tick 28s linear infinite}
+.ticker span{margin:0 1.5rem}
+@keyframes tick{to{transform:translateX(-50%)}}
+.feat{display:grid;min-height:34rem}
+@media(min-width:52rem){.feat{grid-template-columns:1fr 1fr}.feat.flip .big{order:2}}
+.big{display:grid;place-items:center;padding:2rem;position:relative;overflow:hidden}
+.big .num{font-size:clamp(7rem,20vw,16rem)}
+.big svg{position:absolute;inset:0;width:100%;height:100%;opacity:.16}
+.f1 .big{background:var(--ink);color:#fff}.f2 .big{background:var(--sun);color:var(--ink)}
+.txt{padding:clamp(2rem,6vw,4.5rem);display:flex;flex-direction:column;justify-content:center;gap:1rem}
+.txt h2{font-size:clamp(3rem,8vw,6.5rem)}
+.txt p{font-size:1.15rem}.txt b{font-weight:800}
+.cta{align-self:flex-start;background:var(--ink);color:#fff;text-decoration:none;font-weight:800;padding:1rem 1.6rem;border:3px solid var(--ink);transition:transform .2s,background .2s,color .2s}
+.cta:hover{background:var(--sun);color:var(--ink);transform:translateX(6px)}
+.mission{background:var(--ink);color:#fff;padding:clamp(3rem,8vw,6rem) 1.25rem}
+.mission h2{font-size:clamp(2.6rem,7vw,5.5rem);max-width:14ch}
+.mission p{max-width:40rem;margin-top:1.5rem;color:#d7dcf5;font-size:1.15rem}
+footer{background:var(--blue);color:#fff;padding:1.5rem 1.25rem;font-weight:600}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<a class="skip" href="#athletes">Skip to athletes</a>
+<header><a class="brand d" href="#">Sports Management</a><nav aria-label="Primary"><a href="#athletes">Athletes</a><a href="#mission">Mission</a></nav></header>
+<main>
+<section class="hero"><svg viewBox="0 0 200 200" aria-hidden="true" fill="none" stroke="#fff" stroke-width="3"><circle cx="100" cy="100" r="95"/><path d="M5 100h190M100 5v190"/><circle cx="100" cy="100" r="40"/></svg>
+<h1 class="d"><span>Be seen.</span><span>Get recruited.</span></h1>
+<p>Sports Management puts college-bound athletes in front of the coaches and scouts who decide who plays next.</p></section>
+<div class="ticker" aria-hidden="true"><div class="d"><span>Basketball</span><span>Baseball</span><span>Class of 2027</span><span>Basketball</span><span>Baseball</span><span>Class of 2027</span><span>Basketball</span><span>Baseball</span><span>Class of 2027</span><span>Basketball</span><span>Baseball</span><span>Class of 2027</span></div></div>
+<section id="athletes" aria-label="Featured athletes">
+<article class="feat f1"><div class="big" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="#fff" stroke-width="3"><circle cx="100" cy="100" r="60"/><path d="M40 100h120M100 40v120"/></svg><div class="num d">7'2"</div></div>
+<div class="txt"><h2 class="d">Lenuel Narváez</h2><p><b>Basketball</b>, Class of 2027<br>Power Forward / Center</p><p>International experience representing Puerto Rico.</p>
+<a class="cta" href="./recruiting-profile_Lenuel_Narvaez.html">View Recruiting Profile</a></div></article>
+<article class="feat f2 flip"><div class="big" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="#0a0f2c" stroke-width="3"><path d="M100 20 180 100 100 180 20 100Z"/><path d="M100 100 180 100"/></svg><div class="num d">6'2"</div></div>
+<div class="txt"><h2 class="d">Yanluis Avilés</h2><p><b>Baseball</b>, Class of 2027<br>Left-Handed Pitcher</p>
+<a class="cta" href="./Yanluis_Aviles_Baseball_2027.html">View Recruiting Profile</a></div></article>
+</section>
+<section class="mission" id="mission"><h2 class="d">Built for the recruiting process.</h2>
+<p>Coaches have little time and a lot of prospects. We give every athlete a complete recruiting profile that is easy to open, easy to read and easy to share. More athletes and sports are coming.</p></section>
+</main>
+<footer>© <span id="y"></span> Sports Management. Provisional site while our full platform is in development.</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
 </body></html>
