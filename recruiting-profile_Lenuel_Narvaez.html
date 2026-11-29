@@ -171,6 +171,32 @@ h3.sub{font:400 2rem var(--display);margin-top:2.5rem}
 .tl b{font:500 .72rem var(--mono);color:var(--gold);display:block}
 #storyTxt{white-space:pre-line}
 .vid a.play{text-decoration:none;opacity:.9}
+.games{list-style:none;padding:0;margin:2rem 0 1rem;display:grid;gap:.6rem}
+.game{display:grid;grid-template-columns:76px 1fr auto auto;gap:.4rem 1.2rem;align-items:center;background:var(--ink);border:1px solid rgba(242,238,228,.14);border-left:5px solid var(--cream);padding:.8rem 1rem;position:relative}
+.game.home{border-left-color:var(--accent)}
+.game.next{border-color:var(--gold);background:linear-gradient(90deg,rgba(232,163,61,.14),var(--ink) 55%);padding-top:1.5rem}
+.game.next.home{border-left-color:var(--accent)}
+.game .nx{position:absolute;top:0;left:0;background:var(--gold);color:var(--ink);font:500 .62rem var(--mono);padding:.15rem .6rem;letter-spacing:.1em}
+.gd{font:400 .7rem/1.1 var(--mono);color:var(--mute);text-align:center}
+.gd b{display:block;font:400 2rem/1 var(--display);color:var(--cream)}
+.gm strong{font:600 1.05rem var(--body)}
+.tg{display:inline-block;font:500 .62rem var(--mono);padding:.12rem .5rem;margin-left:.5rem;border:1px solid;vertical-align:middle;letter-spacing:.08em}
+.tg.home{background:var(--accent);border-color:var(--accent);color:#fff}
+.tg.away{border-color:var(--cream)}
+.tg.neutral,.tg.s-scheduled{border-color:rgba(232,163,61,.7);color:var(--gold)}
+.tg.s-postponed,.tg.s-cancelled{border-color:#ff6b7d;color:#ff6b7d}
+.tg.s-rescheduled{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.gv{font:400 .75rem var(--mono);color:var(--mute);margin-top:.25rem}
+.gt{font:500 .85rem var(--mono);text-align:right;white-space:nowrap}
+.ga{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:flex-end;align-items:center}
+.ga a{font:500 .72rem var(--mono);padding:.45rem .7rem;border:1px solid var(--cream);text-decoration:none;white-space:nowrap}
+.ga a:hover{background:rgba(242,238,228,.12)}
+.ga a.live{background:var(--accent);border-color:var(--accent);color:#fff}
+.ga span{font:400 .68rem var(--mono);color:var(--mute)}
+.game.cancelled .gm strong{text-decoration:line-through}
+.game.cancelled,.game.postponed{opacity:.78}
+.gempty{border:1px dashed rgba(232,163,61,.6);padding:1.2rem;color:var(--cream);margin:2rem 0 1rem}
+@media(max-width:760px){.game{grid-template-columns:64px 1fr}.gt{grid-column:2;text-align:left}.ga{grid-column:1/-1;justify-content:flex-start}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.col .b,.track i{transform:none}.ln{stroke-dashoffset:0}}
 </style>
 </head>
@@ -197,7 +223,7 @@ h3.sub{font:400 2rem var(--display);margin-top:2.5rem}
   <div class="wrap">
     <div class="who"><strong data-f="name">TBD</strong><span id="barMeta"></span></div>
     <nav aria-label="Sections">
-      <a href="#card">Card</a><a href="#career">Career</a><a href="#season">Season</a><a href="#video">Film</a><a href="#academics">Academics</a>
+      <a href="#card">Card</a><a href="#career">Career</a><a href="#season">Season</a><a href="#video">Film</a><a href="#games">Games</a><a href="#academics">Academics</a>
       <a class="btn" href="#contact">Contact</a>
     </nav>
   </div>
@@ -356,6 +382,20 @@ h3.sub{font:400 2rem var(--display);margin-top:2.5rem}
       <figure class="vid"><a class="play" href="https://www.fiba.basketball/en/events/fiba-u18-americup-2026/teams/puerto-rico" target="_blank" rel="noopener" aria-label="Open FIBA U18 AmeriCup replays for Puerto Rico"></a><figcaption><span>U18 AmeriCup replays</span><span>FIBA</span></figcaption></figure>
       <figure class="vid"><a class="play" href="https://www.youtube.com/watch?v=mMv6d7BXND4" target="_blank" rel="noopener" aria-label="Watch TeleOnce interview, in Spanish"></a><figcaption><span>TeleOnce interview (Spanish)</span><span>Interview, not game film</span></figcaption></figure>
     </div>
+  </div>
+</section>
+
+<!-- UPCOMING GAMES -->
+<section id="games" class="slate" aria-labelledby="gamesH">
+  <div class="wrap">
+    <p class="tag">Varsity schedule • City of Life Christian Academy</p>
+    <h2 id="gamesH">Upcoming Games — Watch Lenuel Live</h2>
+    <p class="hint">Next five scheduled varsity games. All times Eastern (ET). <span class="tg home" style="margin-left:.4rem">HOME</span><span class="tg away">AWAY</span></p>
+    <ol class="games" id="gamesList" aria-live="polite"></ol>
+    <p class="gempty" id="gamesEmpty" hidden>No upcoming varsity games are currently listed. Check the full MaxPreps schedule for the latest updates.</p>
+    <div class="acts"><a class="btn" id="fullSched" href="https://www.maxpreps.com/fl/kissimmee/city-of-life-christian-academy-warriors/basketball/schedule/" target="_blank" rel="noopener">View Full Season Schedule</a></div>
+    <p class="note" id="gamesVerified"></p>
+    <p class="note">Schedule subject to change. Please verify game details before attending.</p>
   </div>
 </section>
 
@@ -596,6 +636,96 @@ document.querySelectorAll('.reveal').forEach(n => io.observe(n));
   const c = $('#pcard'); if (reduce) return;
   c.addEventListener('pointermove', e => { if (e.pointerType === 'touch') return; const b = c.getBoundingClientRect(), x = (e.clientX - b.left) / b.width - .5, y = (e.clientY - b.top) / b.height - .5; c.style.transform = `rotateY(${x * 18}deg) rotateX(${-y * 18}deg)`; });
   c.addEventListener('pointerleave', () => c.style.transform = '');
+})();
+</script>
+<!-- SCHEDULE DATA: edit schedule.json (preferred) or this block. Logic lives in the script below. -->
+<script type="application/json" id="schedule-data">
+{
+  "team": "City of Life Christian Academy Warriors, Varsity Boys Basketball",
+  "season": "2026-27",
+  "timezone": "America/New_York",
+  "scheduleUrl": "https://www.maxpreps.com/fl/kissimmee/city-of-life-christian-academy-warriors/basketball/schedule/",
+  "lastVerified": "2026-10-10",
+  "sourceName": "MaxPreps",
+  "games": [
+    { "date": "2026-11-30", "time": "19:30", "opponent": "Harmony", "homeAway": "home", "venue": { "name": "City of Life Christian Academy", "address": "2874 E Irlo Bronson Memorial Hwy, Kissimmee, FL 34744" }, "streamUrl": null, "status": "scheduled" },
+    { "date": "2026-12-01", "time": "19:30", "opponent": "Altamonte Christian", "homeAway": "away", "venue": { "name": "Altamonte Christian School", "address": "601 Palm Springs Dr, Altamonte Springs, FL 32701" }, "streamUrl": null, "status": "scheduled" },
+    { "date": "2026-12-08", "time": "19:00", "opponent": "Legacy Charter", "homeAway": "away", "venue": { "name": "Legacy Charter School", "address": "1550 E Crown Point Rd, Ocoee, FL 34787" }, "streamUrl": null, "status": "scheduled" },
+    { "date": "2026-12-10", "time": "19:30", "opponent": "Life Christian Academy", "homeAway": "away", "venue": { "name": "Life Christian Academy", "address": "2269 Partin Settlement Rd, Kissimmee, FL 34744" }, "streamUrl": null, "status": "scheduled" },
+    { "date": "2026-12-11", "time": "19:00", "opponent": "Osceola", "homeAway": "away", "venue": { "name": "Osceola High School", "address": "420 S Thacker Ave, Kissimmee, FL 34741" }, "streamUrl": null, "status": "scheduled" },
+    { "date": "2026-12-15", "time": "19:30", "opponent": "Pathways", "homeAway": "home", "venue": { "name": "City of Life Christian Academy", "address": "2874 E Irlo Bronson Memorial Hwy, Kissimmee, FL 34744" }, "streamUrl": null, "status": "scheduled" },
+    { "date": "2026-12-17", "time": "19:30", "opponent": "Tohopekaliga", "homeAway": "home", "venue": { "name": "City of Life Christian Academy", "address": "2874 E Irlo Bronson Memorial Hwy, Kissimmee, FL 34744" }, "streamUrl": null, "status": "scheduled" },
+    { "date": "2026-12-19", "time": null, "opponent": "TBA", "homeAway": "neutral", "venue": null, "streamUrl": null, "status": "scheduled", "note": "Tampa Bay Christmas Invitational" },
+    { "date": "2027-01-04", "time": "19:30", "opponent": "Gateway", "homeAway": "home", "venue": { "name": "City of Life Christian Academy", "address": "2874 E Irlo Bronson Memorial Hwy, Kissimmee, FL 34744" }, "streamUrl": null, "status": "scheduled" },
+    { "date": "2027-01-08", "time": "19:00", "opponent": "Foundation Academy", "homeAway": "away", "venue": { "name": "Foundation Academy" }, "streamUrl": null, "status": "scheduled" },
+    { "date": "2027-01-26", "time": "19:30", "opponent": "All Saints' Academy", "homeAway": "away", "venue": { "name": "All Saints' Academy" }, "streamUrl": null, "status": "scheduled" },
+    { "date": "2027-01-28", "time": "19:30", "opponent": "Victory Christian Academy", "homeAway": "away", "venue": { "name": "Victory Christian Academy" }, "streamUrl": null, "status": "scheduled" }
+  ]
+}
+</script>
+<script>
+/* Upcoming Games: presentation logic only. Data comes from schedule.json when available, else the embedded JSON above. */
+(function () {
+  const ET = 'America/New_York', GAME_MS = 3 * 3600e3, MAX = 5;
+  const $ = s => document.querySelector(s);
+  const mk = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+  const LABEL = { scheduled: 'Scheduled', postponed: 'Postponed', rescheduled: 'Rescheduled', cancelled: 'Cancelled' };
+  const dtf = new Intl.DateTimeFormat('en-US', { timeZone: ET, hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric' });
+
+  /* Convert an Eastern wall-clock date/time to a UTC timestamp (handles daylight saving). */
+  function etToUtc(d, t) {
+    const [y, m, da] = d.split('-').map(Number), [h, mi] = t.split(':').map(Number), want = Date.UTC(y, m - 1, da, h, mi);
+    let u = want;
+    for (let i = 0; i < 2; i++) { const p = Object.fromEntries(dtf.formatToParts(new Date(u)).map(x => [x.type, x.value])); u += want - Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour, +p.minute); }
+    return u;
+  }
+  const start = g => etToUtc(g.date, g.time || '23:59');
+  const end = g => g.time ? start(g) + GAME_MS : start(g);
+  const clean = list => (Array.isArray(list) ? list : []).filter(g => g && /^\d{4}-\d{2}-\d{2}$/.test(g.date) && (g.time == null || /^\d{1,2}:\d{2}$/.test(g.time)));
+  const fmtTime = t => { if (!t) return 'Time TBA'; const [h, m] = t.split(':').map(Number); return `${h % 12 || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'} ET`; };
+  const part = (g, o) => new Intl.DateTimeFormat('en-US', Object.assign({ timeZone: ET }, o)).format(new Date(etToUtc(g.date, '12:00')));
+  const safeUrl = u => typeof u === 'string' && /^https?:\/\//i.test(u) ? u : null;
+
+  function card(g, isNext) {
+    const status = LABEL[g.status] ? g.status : 'scheduled', ha = ['home', 'away', 'neutral'].includes(g.homeAway) ? g.homeAway : null;
+    const li = mk('li', `game ${ha || ''} ${status}${isNext ? ' next' : ''}`);
+    if (isNext) li.appendChild(mk('span', 'nx', 'NEXT GAME'));
+    const gd = mk('div', 'gd', part(g, { weekday: 'short' }).toUpperCase()); gd.appendChild(mk('b', '', part(g, { month: 'short', day: 'numeric' }))); li.appendChild(gd);
+    const gm = mk('div', 'gm'), opp = g.opponent || 'Opponent TBA';
+    gm.appendChild(mk('strong', '', (ha === 'away' ? '@ ' : 'vs ') + opp));
+    if (ha) gm.appendChild(mk('span', 'tg ' + ha, ha.toUpperCase()));
+    gm.appendChild(mk('span', 'tg s-' + status, LABEL[status].toUpperCase()));
+    const v = g.venue || {}, line = [v.name, v.address].filter(Boolean).join(' · ') || 'Venue TBA';
+    gm.appendChild(mk('p', 'gv', [line, g.note, g.originalDate && status === 'rescheduled' ? 'Moved from ' + g.originalDate : ''].filter(Boolean).join(' · ')));
+    li.appendChild(gm);
+    li.appendChild(mk('div', 'gt', fmtTime(g.time)));
+    const ga = mk('div', 'ga');
+    if (v.address && status !== 'cancelled') { const a = mk('a', '', 'Directions'); a.href = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(v.address); a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('aria-label', 'Google Maps directions to ' + (v.name || v.address)); ga.appendChild(a); }
+    const s = safeUrl(g.streamUrl);
+    if (s && status !== 'cancelled') { const a = mk('a', 'live', 'Watch Live'); a.href = s; a.target = '_blank'; a.rel = 'noopener'; ga.appendChild(a); }
+    else if (status !== 'cancelled') ga.appendChild(mk('span', '', 'No live stream listed'));
+    li.appendChild(ga);
+    return li;
+  }
+
+  function render(data) {
+    const list = $('#gamesList'), empty = $('#gamesEmpty'), now = Date.now();
+    list.textContent = '';
+    const up = clean(data.games).filter(g => end(g) > now).sort((a, b) => start(a) - start(b)).slice(0, MAX);
+    const nextIdx = up.findIndex(g => g.status == null || g.status === 'scheduled' || g.status === 'rescheduled');
+    up.forEach((g, i) => list.appendChild(card(g, i === nextIdx)));
+    empty.hidden = up.length > 0;
+    const u = safeUrl(data.scheduleUrl); if (u) $('#fullSched').href = u;
+    const ver = $('#gamesVerified');
+    ver.textContent = 'Schedule last verified: ' + (/^\d{4}-\d{2}-\d{2}$/.test(data.lastVerified || '') ? new Intl.DateTimeFormat('en-US', { timeZone: 'UTC', month: 'short', day: 'numeric', year: 'numeric' }).format(new Date(data.lastVerified + 'T00:00:00Z')) : 'date not available') + ' • Source: ' + (data.sourceName || 'MaxPreps');
+  }
+
+  let current = {};
+  try { current = JSON.parse($('#schedule-data').textContent); } catch (e) { console.warn('Embedded schedule data unreadable', e); }
+  render(current);
+  /* Optional external schedule.json (GitHub Pages). Replaces embedded data when valid; ignored when missing or opened as a local file. */
+  fetch('schedule.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(d => { if (d && Array.isArray(d.games)) { current = d; render(current); } }).catch(() => {});
+  setInterval(() => render(current), 5 * 60 * 1000); /* completed games drop off while the page stays open */
 })();
 </script>
 </body>
