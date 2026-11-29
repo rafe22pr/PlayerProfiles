@@ -1,13 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N2ZMDJVB"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-N2ZMDJVB');</script>
+  <!-- End Google Tag Manager -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Recruiting Profile | 7'2" Wing / PF</title>
@@ -179,6 +175,9 @@ h3.sub{font:400 2rem var(--display);margin-top:2.5rem}
 </style>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N2ZMDJVB" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 <a class="skip" href="#main">Skip to content</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -368,7 +367,9 @@ h3.sub{font:400 2rem var(--display);margin-top:2.5rem}
       <div><div class="gpa" data-f="gpa">TBD</div><p class="tag">Cumulative GPA</p></div>
       <div class="ac"><dl>
         <dt>Intended major</dt><dd data-f="major">TBD</dd>
-        <dt>Graduation</dt><dd data-f="year">TBD</dd>
+        <dt>Graduation</dt><dd>May 2027</dd>
+        <dt>College enrollment</dt><dd>Fall 2027</dd>
+        <dt>NCAA Eligibility Center</dt><dd>Registered • ID# 2406332706</dd>
       </dl></div>
     </div>
   </div>
@@ -465,7 +466,7 @@ document.title = `${has(PLAYER.name) ? PLAYER.name : 'Recruiting Profile'} | ${h
 /* Overview grid */
 $('#ovGrid').textContent = '';
 [['Height', `7'2" listed`], ['Weight', has(PLAYER.weight) ? PLAYER.weight + ' lbs' : ''], ['Position', 'Wing / Power Forward'], ['Class', PLAYER.year], ['Jersey', has(PLAYER.jersey) ? '#' + PLAYER.jersey : ''], ['Hometown', 'Bayamón, PR'],
- ['National team', 'PR U18 / U20'], ['Wingspan', PLAYER.wingspan], ['Standing Reach', PLAYER.reach], ['Vertical', PLAYER.vertical], ['Hand', PLAYER.hand], ['GPA', PLAYER.gpa]].forEach(([k, v]) => {
+ ['National team', 'PR U18 / U20'], ['Wingspan', PLAYER.wingspan], ['Standing Reach', PLAYER.reach], ['Vertical', PLAYER.vertical], ['Hand', PLAYER.hand], ['GPA', PLAYER.gpa], ['NCAA ID', '2406332706']].forEach(([k, v]) => {
   const d = el('div'); d.appendChild(el('dt', '', k)); const dd = el('dd'); has(v) ? dd.textContent = v : dd.appendChild(tbd()); d.appendChild(dd); $('#ovGrid').appendChild(d);
 });
 
