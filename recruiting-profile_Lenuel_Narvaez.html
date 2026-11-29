@@ -273,7 +273,7 @@ h3.sub{font:400 2rem var(--display);margin-top:2.5rem}
       <p class="tag">Player card</p>
       <h2>Seven-two.<br>Wing / Power Forward.</h2>
       <p>7'2" wing / power forward, Class of 2027. Puerto Rico U20 gold medalist, FIBA U18 AmeriCup blocks leader and varsity captain at City of Life Christian Academy in Kissimmee, Florida. <small style="color:var(--mute)">*2026–27, two games.</small></p>
-      <a class="btn" id="filmBtn" href="#">Request Full Game Film</a>
+      <a class="btn" id="filmBtn" href="#">Game Highlights</a>
       <p class="hint" id="mailNote"></p>
     </div>
   </div>
@@ -374,7 +374,7 @@ h3.sub{font:400 2rem var(--display);margin-top:2.5rem}
   <div class="wrap">
     <h2>Game film</h2>
     <div class="acts" style="margin-top:1.5rem">
-      <a class="btn" href="https://www.youtube.com/@LenuelHoops/videos" target="_blank" rel="noopener">Watch Game Film</a>
+      <a class="btn" href="https://www.youtube.com/@LenuelHoops/videos" target="_blank" rel="noopener">Watch Game Highlights</a>
       <a class="btn ghost" href="https://www.youtube.com/@LenuelHoops" target="_blank" rel="noopener">View YouTube Channel</a>
     </div>
     <p class="hint">Explore Lenuel's basketball videos on LenuelHoops. For international competition footage and statistics, see his FIBA player and team pages.</p>
@@ -422,7 +422,7 @@ h3.sub{font:400 2rem var(--display);margin-top:2.5rem}
     <div class="cards" id="contactCards"></div>
     <div class="acts">
       <button class="btn ghost" id="copyBtn" aria-disabled="true">Copy Email</button>
-      <a class="btn" id="filmBtn2" href="#">Request Full Game Film</a>
+      <a class="btn" id="filmBtn2" href="#">Request Full Game</a>
     </div>
     <p class="hint" id="mailNote2"></p>
   </div>
@@ -570,7 +570,7 @@ PLAYER.contact.people.forEach(p => {
 
 /* Mailto + copy */
 const email = PLAYER.contact.email || '';
-const subj = `Game Film Request: ${has(PLAYER.name) ? PLAYER.name : 'Player'}, ${has(PLAYER.year) ? PLAYER.year : ''} Wing / PF 7'2"`.replace(/\s+/g, ' ');
+const subj = `Game Highlights Request: ${has(PLAYER.name) ? PLAYER.name : 'Player'}, ${has(PLAYER.year) ? PLAYER.year : ''} Wing / PF 7'2"`.replace(/\s+/g, ' ');
 const body = `Hello,\n\nI'm a college coach interested in learning more about ${has(PLAYER.name) ? PLAYER.name : 'this player'}. Could you please send full game film and any updated measurables?\n\nThank you,\n`;
 const mailto = `mailto:${email}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
 ['#filmBtn', '#filmBtn2'].forEach(s => $(s).href = mailto);
