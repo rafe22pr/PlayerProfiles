@@ -185,6 +185,13 @@ h3.sub{font:400 2rem var(--display);margin-top:2.5rem}
 .medal{font:400 .7rem var(--mono);color:var(--mute);max-width:26ch;padding-bottom:.3rem}
 .medal b{display:block;font:400 2rem/1 var(--display);color:var(--gold)}
 @media(max-width:560px){.honors li{font-size:.6rem;padding-right:.5rem}.honors b{font-size:1.5rem}}
+.hl{margin:.4rem 0 1.1rem;padding-left:1.1rem;font-size:.95rem}
+.pend{display:block;font:400 .62rem var(--mono);color:var(--gold);letter-spacing:.04em}
+.tw.sticky table{min-width:780px}
+.tw.sticky td:first-child,.tw.sticky th:first-child{position:sticky;left:0;background:var(--ink);z-index:1}
+.skill[hidden]{display:none}
+.src{font:400 .7rem/1.8 var(--mono);color:var(--mute);margin-top:1rem}
+.src a{color:var(--gold)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.ln{stroke-dashoffset:0}}
 </style>
 </head>
@@ -236,7 +243,7 @@ h3.sub{font:400 2rem var(--display);margin-top:2.5rem}
       <ul class="honors" aria-label="Key achievements">
         <li><b>1.7 BPG</b>FIBA U18 AmeriCup blocks leader</li>
         <li><b>Captain</b>City of Life Christian Academy</li>
-        <li><b>31.0 PPG</b>Senior season, 2 games</li>
+        <li id="heroPpgItem" hidden><b id="heroPpg"></b><span id="heroPpgNote"></span></li>
       </ul>
       <dl class="grid" id="ovGrid"></dl>
       <p class="note">Height is roster-listed. Statistics come from FIBA (international) and MaxPreps (coach-entered).</p>
@@ -304,11 +311,20 @@ h3.sub{font:400 2rem var(--display);margin-top:2.5rem}
 <section id="season">
   <div class="wrap">
     <h2>Senior season</h2>
-    <p class="note">City of Life Christian Academy • 2026–27 • team 2–0 • coach-entered MaxPreps stats updated Nov. 24, 2026. Early-season sample of two games, not final averages.</p>
+    <p class="note" id="srNote">Loading senior season statistics…</p>
     <ul class="kpis" id="kSr" aria-label="Senior season averages"></ul>
+    <h3 class="sub" id="srLogH" hidden></h3>
     <div id="tSr"></div>
-    <p class="note">Shooting totals through two games: FG 27/37, 3PT 1/2, FT 7/9.</p>
-    <p class="rank">Player of the Game on Nov. 20 (34 points, 18 rebounds, 5 steals), after 28 points in a 74–64 win on Nov. 16. Team leader in points, rebounds, FG%, steals and blocks. MaxPreps snapshot: No. 1 in scoring in Florida 1A District 7 and the Sunshine State Athletic Association; No. 2 in Florida Division 1A. These are high school rankings, not NCAA rankings.</p>
+    <p class="note" id="srShoot"></p>
+    <p class="note" id="srLogNote"></p>
+    <div class="rank" id="srRank" hidden>
+      <p class="tag">Performance highlights</p>
+      <ul class="hl" id="srHl"></ul>
+      <p class="tag" id="srRkH"></p>
+      <ul class="hl" id="srRk"></ul>
+      <p class="note" id="srRkNote"></p>
+    </div>
+    <p class="src" id="srSources"><a href="https://www.maxpreps.com/fl/kissimmee/city-of-life-christian-academy-warriors/athletes/lenuel-narvaez/basketball/stats/?careerid=g44rrjd5ntvcc" target="_blank" rel="noopener">View full statistics on MaxPreps</a></p>
     <h3 class="sub">Career at a glance</h3>
     <div id="tGlance"></div>
     <p class="note">Each competition is shown on its own and never averaged together.</p>
@@ -376,11 +392,11 @@ h3.sub{font:400 2rem var(--display);margin-top:2.5rem}
           <p class="pos">WING / PF • CLASS OF <span data-f="year" data-plain>TBD</span></p>
           <h3 data-f="name" data-plain>TBD</h3>
           <div class="big">7'2"</div>
-          <div class="three"><span><b>7'2"</b>HEIGHT</span><span><b>31.0</b>PPG*</span><span><b>12.5</b>RPG*</span></div>
+          <div class="three"><span><b>7'2"</b>HEIGHT</span><span><b id="cardPpg">—</b>PPG*</span><span><b id="cardRpg">—</b>RPG*</span></div>
         </div>
         <div class="cn" id="cn"></div>
       </article>
-      <p class="note">*2026–27 senior season, two games.</p>
+      <p class="note" id="cardNote"></p>
     </div>
     <div id="contact">
       <h2>Contact</h2>
@@ -425,11 +441,11 @@ const PLAYER = {
   story: "Lenuel Narváez is a 7'2\" basketball prospect in the Class of 2027 at City of Life Christian Academy in Kissimmee, Florida. He has represented Puerto Rico at both the U18 and U20 international levels. At age 17, he was selected for Puerto Rico's gold-medal-winning men's U20 team at the 2026 Central American and Caribbean Games in Santo Domingo. Earlier that summer, he led the FIBA U18 AmeriCup in blocked shots and helped Puerto Rico earn a berth at the 2027 FIBA U19 Basketball World Cup.\n\nHis development spans Florida and Puerto Rico, including St. Cloud High School, Central Florida Squad and Academia Cristiana Candelaria. Lenuel is now a varsity captain, pursuing collegiate basketball alongside his interest in sports therapy.",
   objective: "Pursuing NCAA Division I basketball opportunities, with a future in sports therapy.",
   progress: [{label:"DOM",value:3},{label:"VEN",value:1},{label:"CAN",value:2},{label:"ARG",value:1},{label:"CAN",value:3},{label:"BRA",value:0}], // blocks by game, FIBA U18 AmeriCup
-  skills: {
-    "Rim Protection": "Led the FIBA U18 AmeriCup in blocks (1.7 per game). Averages 2.0 BPG early in his senior season.",
-    "Rebounding": "12.5 RPG, including 6.0 offensive rebounds per game, through two senior games.",
-    "Post Scoring": "73% FG and 31.0 PPG through two senior games. 56.3% on two-pointers at the U18 AmeriCup.",
-    "Shooting Range": "Small samples: 1 of 2 from three this season."
+  skills: {   // static, non-senior evidence; senior-season figures are added from lenuel-stats.json
+    "Rim Protection": "Led the FIBA U18 AmeriCup in blocks (1.7 per game).",
+    "Rebounding": "",
+    "Post Scoring": "56.3% on two-pointers at the U18 AmeriCup.",
+    "Shooting Range": ""
   },
   contact: { email: "lenuelwarrior@gmail.com", people: [
     { role: "Athlete", name: "Lenuel Narváez", email: "lenuelwarrior@gmail.com", phone: "689-223-0489" },
@@ -483,21 +499,17 @@ kp('#kU18', [['1.7', 'BPG, tournament leader'], ['22.1', 'MPG'], ['6.8', 'PPG'],
 tb('#tU18', ['Date', 'Opponent', 'Stage', 'MIN', 'PTS', 'REB', 'AST', 'BLK', 'FG'], [
   ['Jun 1', 'Dominican Republic', 'Group', 19, 6, 5, 0, 3, '3/6'], ['Jun 2', 'Venezuela', 'Group', 22, 10, 4, 0, 1, '5/5'], ['Jun 4', 'Canada', 'Group', 24, 4, 4, 2, 2, '2/8'],
   ['Jun 5', 'Argentina', 'Quarterfinal', 17, 11, 1, 0, 1, '5/6'], ['Jun 6', 'Canada', 'Semifinal', 28, 0, 1, 1, 3, '0/5'], ['Jun 7', 'Brazil', 'Bronze medal game', 23, 10, 6, 1, 0, '4/8']]);
-kp('#kSr', [['31.0', 'PPG'], ['12.5', 'RPG'], ['3.0', 'SPG'], ['2.0', 'BPG'], ['2.5', 'APG'], ['73.0%', 'FG']]);
-tb('#tSr', ['Date', 'Opponent', 'Result', 'MIN', 'PTS', 'REB', 'AST', 'STL', 'BLK', 'FG', 'FT'], [
-  ['Nov 20', 'Southland Christian', 'W 92–61', 24, 34, 18, 4, 5, 1, '15/21', '4/4']]);
 tb('#tGlance', ['Season', 'Team', 'Level', 'GP', 'PPG', 'RPG', 'BPG', 'Note'], [
   ['2024–25', 'St. Cloud HS', 'Varsity', 12, '2.6', '2.0', '0.9', 'Listed 6\'8"'],
   ['2025–26', 'Academia Cristiana Candelaria', 'High school, PR', '', '21.5', '6.0', '', 'Top Ranked Buzzer Beater tournament averages'],
-  ['Jun 2026', 'Puerto Rico U18', 'FIBA U18 AmeriCup', 6, '6.8', '3.5', '1.7', 'Blocks leader'],
-  ['2026–27', 'City of Life Christian Academy', 'Varsity', 2, '31.0', '12.5', '2.0', 'Captain; through Nov. 24']]);
+  ['Jun 2026', 'Puerto Rico U18', 'FIBA U18 AmeriCup', 6, '6.8', '3.5', '1.7', 'Blocks leader']]);
 [['Age 4', 'Began playing basketball.'], ['Age 5', 'Moved to Florida.'], ['2024–25', 'St. Cloud High School varsity and Central Florida Squad.'], ['2025', 'Trained with the Puerto Rico U17 program under Eddin Santiago (training, not a competition appearance).'],
  ['2025–26', 'Academia Cristiana Candelaria, Toa Baja, Puerto Rico.'], ['Jun 2026', 'Puerto Rico U18 at the FIBA U18 AmeriCup; led the tournament in blocks.'],
  ['Jul–Aug 2026', 'Puerto Rico U20 wins gold at the Central American and Caribbean Games.'], ['Nov 2026', 'Varsity captain at City of Life Christian Academy; listed at 7\'2".']]
  .forEach(([a, b]) => { const li = el('li'); li.appendChild(el('b', '', a)); li.appendChild(document.createTextNode(b)); $('#tl').appendChild(li); });
 
 /* Skills */
-Object.entries(PLAYER.skills).forEach(([k, ev]) => { const r = el('div', 'skill'); r.appendChild(el('strong', '', k)); r.appendChild(el('p', 'ev', ev)); $('#skillList').appendChild(r); });
+Object.entries(PLAYER.skills).forEach(([k, ev]) => { const r = el('div', 'skill'); r.dataset.skill = k; r.hidden = !ev; r.appendChild(el('strong', '', k)); r.appendChild(el('p', 'ev', ev)); $('#skillList').appendChild(r); });
 
 /* Story + objective */
 has(PLAYER.story) ? $('#storyTxt').textContent = PLAYER.story : $('#storyTxt').appendChild(tbd());
@@ -681,6 +693,74 @@ document.querySelectorAll('.reveal').forEach(n => io.observe(n));
   setState('loading');
   load();
   setInterval(load, REFRESH_MS);
+})();
+</script>
+<script>
+/* Senior season: fetch lenuel-stats.json, validate and render. All statistics live in that file. */
+(function () {
+  const SRC = 'lenuel-stats.json', DASH = '—';
+  const FAIL = 'Senior season statistics are temporarily unavailable. Please check MaxPreps for the latest updates.';
+  const $ = s => document.querySelector(s);
+  const mk = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+  const num = v => typeof v === 'number' && isFinite(v);
+  const cell = v => num(v) ? String(v) : DASH;
+  const pct = (m, a) => num(m) && num(a) && a > 0 ? (100 * m / a).toFixed(1) + '%' : DASH;
+  const frac = (m, a, p) => num(m) && num(a) ? m + '/' + a : (num(p) ? p + '%' : DASH);
+  const iso = /^\d{4}-\d{2}-\d{2}$/;
+  const fdate = (d, o) => new Intl.DateTimeFormat('en-US', Object.assign({ timeZone: 'UTC' }, o)).format(new Date(d + 'T12:00:00Z'));
+  const games = n => n + (n === 1 ? ' game' : ' games');
+  const valid = d => d && typeof d === 'object' && Array.isArray(d.games) && d.averages && d.shooting && d.statGames && d.teamRecord && iso.test(d.lastVerified || '');
+
+  function logTable(list) {
+    const seen = new Set(), rows = list.filter(g => g && iso.test(g.date) && g.status === 'final').filter(g => { const k = g.date + '|' + g.opponent; if (seen.has(k)) return false; seen.add(k); return true; }).sort((a, b) => b.date.localeCompare(a.date));
+    const w = mk('div', 'tw sticky'), t = mk('table'), hr = mk('tr');
+    ['Date', 'Opponent', 'Result', 'MIN', 'PTS', 'REB', 'AST', 'STL', 'BLK', 'FG', 'FT'].forEach(x => hr.appendChild(mk('th', '', x))); t.appendChild(hr);
+    rows.forEach(g => {
+      const tr = mk('tr'), opp = mk('td', 'l', (g.homeAway === 'away' ? '@ ' : '') + (g.opponent || DASH));
+      if (g.statsStatus === 'partial') opp.appendChild(mk('small', 'pend', 'Partial stats'));
+      else if (g.statsStatus === 'pending') opp.appendChild(mk('small', 'pend', 'Stats pending'));
+      const res = g.result && num(g.teamScore) && num(g.oppScore) ? g.result + ' ' + g.teamScore + '–' + g.oppScore : DASH;
+      [fdate(g.date, { month: 'short', day: 'numeric' })].forEach(x => tr.appendChild(mk('td', '', x))); tr.appendChild(opp);
+      [res, cell(g.min), cell(g.pts), cell(g.reb), cell(g.ast), cell(g.stl), cell(g.blk), frac(g.fgm, g.fga, g.fgPct), frac(g.ftm, g.fta, g.ftPct)].forEach(x => tr.appendChild(mk('td', '', x)));
+      t.appendChild(tr);
+    });
+    w.appendChild(t); return w;
+  }
+
+  function render(d) {
+    const a = d.averages, s = d.shooting, n = d.statGames.included, r = d.teamRecord, f1 = v => num(v) ? v.toFixed(1) : DASH;
+    $('#srNote').textContent = `${d.team.split(',')[0]} • ${d.season.replace('-', '–')} • Team record ${r.wins}–${r.losses} • Individual statistics published for ${n} of ${r.gamesPlayed} games (${d.statsEnteredBy || 'coach'}-entered MaxPreps stats). Averages cover those ${n} games.`;
+    const k = $('#kSr'); k.textContent = '';
+    [[f1(a.ppg), 'PPG'], [f1(a.rpg), 'RPG'], [f1(a.spg), 'SPG'], [f1(a.bpg), 'BPG'], [f1(a.apg), 'APG'], [pct(s.fgm, s.fga), `FG (${s.fgm}/${s.fga})`]].forEach(([v, l]) => { const li = mk('li'); li.appendChild(mk('b', '', v)); li.appendChild(document.createTextNode(l)); k.appendChild(li); });
+    const lh = $('#srLogH'); lh.textContent = d.season.replace('-', '–') + ' game log'; lh.hidden = false;
+    $('#tSr').textContent = ''; $('#tSr').appendChild(logTable(d.games));
+    $('#srShoot').textContent = `Shooting totals through ${games(n)} with published stats: FG ${s.fgm}/${s.fga} (${pct(s.fgm, s.fga)}), 3PT ${s.tpm}/${s.tpa} (${pct(s.tpm, s.tpa)}), FT ${s.ftm}/${s.fta} (${pct(s.ftm, s.fta)}).`;
+    $('#srLogNote').textContent = d.gameLogNote || '';
+    const hl = $('#srHl'), rk = $('#srRk'); hl.textContent = ''; rk.textContent = '';
+    (d.highlights || []).forEach(x => hl.appendChild(mk('li', '', x)));
+    const R = d.rankings || {}, items = Array.isArray(R.items) ? R.items : [];
+    items.forEach(i => rk.appendChild(mk('li', '', `No. ${i.rank} in ${i.category ? i.category.toLowerCase() + ': ' : ''}${i.scope}`)));
+    $('#srRkH').textContent = items.length ? 'High school rankings (MaxPreps' + (iso.test(R.asOf || '') ? ', as of ' + fdate(R.asOf, { month: 'short', day: 'numeric', year: 'numeric' }) : '') + ')' : '';
+    $('#srRkNote').textContent = items.length ? (R.disclaimer || '') : '';
+    $('#srRank').hidden = !(d.highlights || []).length && !items.length;
+    const src = $('#srSources'); src.textContent = 'Statistics last verified ' + fdate(d.lastVerified, { month: 'short', day: 'numeric', year: 'numeric' }) + '. Sources: ';
+    (d.sources || []).forEach((x, i) => { if (!/^https?:\/\//i.test(x.url || '')) return; if (i) src.appendChild(document.createTextNode(' · ')); const l = mk('a', '', x.label); l.href = x.url; l.target = '_blank'; l.rel = 'noopener'; src.appendChild(l); });
+    /* Hero highlight, player card, career table and skill evidence */
+    $('#heroPpg').textContent = f1(a.ppg) + ' PPG'; $('#heroPpgNote').textContent = 'Senior season, ' + games(n); $('#heroPpgItem').hidden = false;
+    $('#cardPpg').textContent = f1(a.ppg); $('#cardRpg').textContent = f1(a.rpg); $('#cardNote').textContent = `*${d.season.replace('-', '–')} senior season, ${games(n)}.`;
+    const gt = $('#tGlance table'); if (gt) { const old = gt.querySelector('tr[data-live]'); if (old) old.remove(); const tr = mk('tr'); tr.dataset.live = '1';
+      [d.season.replace('-', '–'), d.team.split(',')[0].replace(/ Warriors$/, ''), 'Varsity', n, f1(a.ppg), f1(a.rpg), f1(a.bpg), `Captain; team ${r.wins}–${r.losses}, stats through ${games(n)}`].forEach(x => tr.appendChild(mk('td', '', String(x)))); gt.appendChild(tr); }
+    const add = (name, text) => { const row = document.querySelector('[data-skill="' + name + '"]'); if (!row) return; const p = row.querySelector('.ev'); p.textContent = (p.textContent ? p.textContent + ' ' : '') + text; row.hidden = false; };
+    add('Rim Protection', `Averages ${f1(a.bpg)} BPG in his senior season (${games(n)} with published stats).`);
+    add('Rebounding', `${f1(a.rpg)} RPG in his senior season.`);
+    add('Post Scoring', `${pct(s.fgm, s.fga)} FG and ${f1(a.ppg)} PPG in his senior season.`);
+    add('Shooting Range', `Small sample: ${s.tpm} of ${s.tpa} from three this season.`);
+  }
+
+  fetch(SRC, { cache: 'no-cache' })
+    .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(d => { if (!valid(d)) throw new Error('Invalid statistics format'); render(d); })
+    .catch(() => { $('#srNote').textContent = FAIL; });
 })();
 </script>
 </body>

@@ -1,0 +1,140 @@
+{
+  "player": "Lenuel Narváez",
+  "team": "City of Life Christian Academy Warriors, Varsity Boys Basketball",
+  "season": "2026-27",
+  "lastVerified": "2026-11-30",
+  "statsEnteredBy": "coach",
+  "teamRecord": {
+    "wins": 3,
+    "losses": 0,
+    "gamesPlayed": 3
+  },
+  "statGames": {
+    "included": 2,
+    "teamGames": 3
+  },
+  "averages": {
+    "ppg": 31.0,
+    "rpg": 12.5,
+    "spg": 3.0,
+    "bpg": 2.0,
+    "apg": 2.5
+  },
+  "shooting": {
+    "fgm": 27,
+    "fga": 37,
+    "tpm": 1,
+    "tpa": 2,
+    "ftm": 7,
+    "fta": 9
+  },
+  "gameLogNote": "— means the value has not been published. Individual statistics for the Nov. 30 game were not yet available at the last check and will be added when the coach enters them.",
+  "games": [
+    {
+      "date": "2026-11-30",
+      "opponent": "Harmony",
+      "homeAway": "home",
+      "status": "final",
+      "result": "W",
+      "teamScore": 78,
+      "oppScore": 72,
+      "statsStatus": "pending"
+    },
+    {
+      "date": "2026-11-20",
+      "opponent": "Southland Christian",
+      "homeAway": "away",
+      "status": "final",
+      "result": "W",
+      "teamScore": 92,
+      "oppScore": 61,
+      "statsStatus": "complete",
+      "min": 24,
+      "pts": 34,
+      "reb": 18,
+      "oreb": 8,
+      "ast": 4,
+      "stl": 5,
+      "blk": 1,
+      "fgm": 15,
+      "fga": 21,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 4,
+      "fta": 4
+    },
+    {
+      "date": "2026-11-16",
+      "opponent": "International Community",
+      "homeAway": "home",
+      "status": "final",
+      "result": "W",
+      "teamScore": 74,
+      "oppScore": 64,
+      "statsStatus": "partial",
+      "pts": 28,
+      "reb": 7,
+      "blk": 3,
+      "fgPct": 75,
+      "ftPct": 60
+    }
+  ],
+  "highlights": [
+    "Player of the Game, Nov. 20 at Southland Christian (MaxPreps)",
+    "Double-double on Nov. 20: 34 points and 18 rebounds (8 offensive)",
+    "28 points, 7 rebounds and 3 blocks in the Nov. 16 season opener (74–64)",
+    "Season highs through two games with published stats: 34 points, 18 rebounds, 5 steals, 3 blocks",
+    "Leads his team in points, rebounds, steals, blocks and field goal percentage (MaxPreps team stats)"
+  ],
+  "rankings": {
+    "asOf": "2026-11-24",
+    "items": [
+      {
+        "rank": 1,
+        "category": "Scoring",
+        "scope": "Florida 1A District 7"
+      },
+      {
+        "rank": 1,
+        "category": "Scoring",
+        "scope": "Sunshine State Athletic Association"
+      },
+      {
+        "rank": 2,
+        "category": null,
+        "scope": "Florida Division 1A"
+      }
+    ],
+    "disclaimer": "These are high school rankings, not NCAA recruiting rankings."
+  },
+  "sources": [
+    {
+      "label": "MaxPreps athlete profile",
+      "url": "https://www.maxpreps.com/fl/kissimmee/city-of-life-christian-academy-warriors/athletes/lenuel-narvaez/?careerid=g44rrjd5ntvcc"
+    },
+    {
+      "label": "Athlete stats",
+      "url": "https://www.maxpreps.com/fl/kissimmee/city-of-life-christian-academy-warriors/athletes/lenuel-narvaez/basketball/stats/?careerid=g44rrjd5ntvcc"
+    },
+    {
+      "label": "Team stats",
+      "url": "https://www.maxpreps.com/fl/kissimmee/city-of-life-christian-academy-warriors/basketball/stats/"
+    },
+    {
+      "label": "Team schedule",
+      "url": "https://www.maxpreps.com/fl/kissimmee/city-of-life-christian-academy-warriors/basketball/schedule/"
+    },
+    {
+      "label": "Nov. 20 box score",
+      "url": "https://www.maxpreps.com/fl/basketball/game/city-of-life-christian-academy-kissimmee-vs-southland-christian-kissimmee/11-20-2026/?c=ae52c47a-685e-4a57-8876-5b45db38b760"
+    },
+    {
+      "label": "Nov. 16 recap",
+      "url": "https://www.maxpreps.com/news/aR4ngS7TK0inXidIRq7wdg/basketball-recap-international-community-falls-to-city-of-life-christian-academy--how-to-watch.htm"
+    },
+    {
+      "label": "Nov. 30 recap",
+      "url": "https://www.maxpreps.com/news/0CcKnLVz-Ey7q9l2wOABQw/basketball-recap-city-of-life-christian-academy-beats-harmony-for-its-third-straight-victory--how-to-watch.htm"
+    }
+  ]
+}
