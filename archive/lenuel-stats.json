@@ -1,0 +1,109 @@
+      "doubleDouble": false
+    }
+  ],
+  "highlights": [
+    "Player of the Game, Nov. 20 at Southland Christian (MaxPreps)",
+    "Double-double on Nov. 20: 34 points and 18 rebounds (8 offensive)",
+    "28 points, 7 rebounds and 3 blocks in the Nov. 16 season opener (74–64)",
+    "Double-double on Nov. 30 vs Harmony: 26 points and 14 rebounds in 32 minutes (78–72 W).",
+    "Double-double on Dec. 1 at Altamonte Christian: 32 points, 10 rebounds, 5 assists, 5 steals and 3 blocks in 26 minutes (85–76 W).",
+    "Scored at least 26 points in all four games; 120 total points and three double-doubles.",
+    "Scoring season high: 34 points; rebounding season high: 18.",
+    "Team leader in points, rebounds, steals, blocks and field goal percentage; second in assists and free throw percentage (MaxPreps, Dec. 1)."
+  ],
+  "rankings": {
+    "asOf": "2026-11-24",
+    "items": [
+      {
+        "rank": 1,
+        "category": "Scoring",
+        "scope": "Florida 1A District 7"
+      },
+      {
+        "rank": 1,
+        "category": "Scoring",
+        "scope": "Sunshine State Athletic Association"
+      },
+      {
+        "rank": 2,
+        "category": null,
+        "scope": "Florida Division 1A"
+      }
+    ],
+    "disclaimer": "High school rankings, not NCAA recruiting rankings. Historical snapshot; not reverified on Dec. 1."
+  },
+  "sources": [
+    {
+      "label": "MaxPreps athlete profile",
+      "url": "https://www.maxpreps.com/fl/kissimmee/city-of-life-christian-academy-warriors/athletes/lenuel-narvaez/?careerid=g44rrjd5ntvcc"
+    },
+    {
+      "label": "Athlete stats",
+      "url": "https://www.maxpreps.com/fl/kissimmee/city-of-life-christian-academy-warriors/athletes/lenuel-narvaez/basketball/stats/?careerid=g44rrjd5ntvcc"
+    },
+    {
+      "label": "Team stats",
+      "url": "https://www.maxpreps.com/fl/kissimmee/city-of-life-christian-academy-warriors/basketball/stats/"
+    },
+    {
+      "label": "Team schedule",
+      "url": "https://www.maxpreps.com/fl/kissimmee/city-of-life-christian-academy-warriors/basketball/schedule/"
+    },
+    {
+      "label": "Nov. 20 box score",
+      "url": "https://www.maxpreps.com/fl/basketball/game/city-of-life-christian-academy-kissimmee-vs-southland-christian-kissimmee/11-20-2026/?c=ae52c47a-685e-4a57-8876-5b45db38b760"
+    },
+    {
+      "label": "Nov. 16 recap",
+      "url": "https://www.maxpreps.com/news/aR4ngS7TK0inXidIRq7wdg/basketball-recap-international-community-falls-to-city-of-life-christian-academy--how-to-watch.htm"
+    },
+    {
+      "label": "Nov. 30 recap",
+      "url": "https://www.maxpreps.com/news/0CcKnLVz-Ey7q9l2wOABQw/basketball-recap-city-of-life-christian-academys-seniors-lead-the-way--how-to-watch.htm"
+    },
+    {
+      "label": "Dec. 1 box score — individual statistics",
+      "url": "https://www.maxpreps.com/fl/basketball/game/altamonte-christian-altamonte-springs-vs-city-of-life-christian-academy-kissimmee/12-1-2026/?c=74f9b888-d2db-4cc3-90b5-7730460d27eb&tab=Stats"
+    },
+    {
+      "label": "Nov. 30 individual game report",
+      "url": "https://www.maxpreps.com/news/_A4T-70Ie0q3opSagXLepQ/lenuel-narvaez-game-report-vs-harmony--how-to-watch.htm"
+    }
+  ],
+  "verification": {
+    "shooting": {
+      "asOf": "2026-12-01",
+      "basis": "Nov. 30 verified prior JSON and Dec. 1 MaxPreps box score; percentages calculated from four game logs; FG% and FT% rounded display cross-checked against team leaders."
+    },
+    "otherStats": {
+      "gamesIncluded": 4,
+      "basis": "MaxPreps athlete season averages and team leader totals. Minutes, offensive/defensive rebounds, turnovers and fouls totals derived from four-game published averages and integer count constraints. Dec. 1 individual box score verified; Harmony rebounds verified in game report. Historical game log retains unverified fields as missing."
+    },
+    "sourceLinks": "Updated sources for current season averages, schedule, team leaders and Dec. 1 game. Historical rankings retained; not refreshed."
+  },
+  "per32": {
+    "pts": 33.7,
+    "ast": 3.1,
+    "reb": 13.8,
+    "stl": 3.6,
+    "blk": 2.8,
+    "to": 2.8,
+    "pf": 2.5
+  },
+  "miscTotals": {
+    "astTo": 1.1,
+    "stlTo": 1.3,
+    "stlPf": 1.44,
+    "blkPf": 1.11
+  },
+  "teamLeaders": {
+    "asOf": "2026-12-01",
+    "ppg": 1,
+    "rpg": 1,
+    "spg": 1,
+    "bpg": 1,
+    "fgPct": 1,
+    "apg": 2,
+    "ftPct": 2
+  }
+}
