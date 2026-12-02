@@ -1,184 +1,15 @@
-{
-  "player": "Lenuel Narváez",
-  "team": "City of Life Christian Academy Warriors, Varsity Boys Basketball",
-  "season": "2026-27",
-  "lastVerified": "2026-11-30",
-  "statsEnteredBy": "coach",
-  "teamRecord": {
-    "wins": 3,
-    "losses": 0,
-    "gamesPlayed": 3
-  },
-  "statGames": {
-    "included": 3,
-    "teamGames": 3,
-    "shooting": 3,
-    "rebounds": 2,
-    "assists": 2,
-    "steals": 2,
-    "blocks": 2
-  },
-  "averages": {
-    "ppg": 29.3,
-    "mpg": 29.3,
-    "rpg": 12.5,
-    "spg": 3.0,
-    "bpg": 2.0,
-    "apg": 2.5
-  },
-  "averageGames": {
-    "ppg": 3,
-    "mpg": 3,
-    "rpg": 2,
-    "spg": 2,
-    "bpg": 2,
-    "apg": 2
-  },
-  "totals": {
-    "min": 88,
-    "pts": 88
-  },
-  "shooting": {
-    "fgm": 38,
-    "fga": 51,
-    "fgPct": 74.5,
-    "tpm": 2,
-    "tpa": 3,
-    "tpPct": 66.7,
-    "ftm": 10,
-    "fta": 12,
-    "ftPct": 83.3,
-    "twoFgm": 36,
-    "twoFga": 48,
-    "twoFgPct": 75.0,
-    "pps": 1.7,
-    "afgPct": 76,
-    "maxPrepsDisplayedPercentages": {
-      "fgPct": 75,
-      "tpPct": 67,
-      "ftPct": 83,
-      "twoFgPct": 75
-    }
-  },
-  "gameLogNote": "An em dash means a value is unavailable in the supplied sources. Shooting and scoring statistics cover three games; rebound, assist, steal and block averages retain the previously reported two-game sample. Harmony non-shooting statistics have not been verified from the supplied screenshots.",
-  "games": [
-    {
-      "date": "2026-11-30",
-      "opponent": "Harmony",
-      "homeAway": "home",
-      "status": "final",
-      "result": "W",
-      "teamScore": 78,
-      "oppScore": 72,
-      "statsStatus": "partial",
-      "min": 32,
-      "pts": 26,
-      "reb": 14,
-      "oreb": 2,
-      "ast": null,
-      "stl": null,
-      "blk": null,
-      "fgm": 11,
-      "fga": 14,
-      "fgPct": 78.6,
-      "tpm": 1,
-      "tpa": 1,
-      "tpPct": 100,
-      "ftm": 3,
-      "fta": 3,
-      "ftPct": 100,
-      "twoFgm": 10,
-      "twoFga": 13,
-      "twoFgPct": 76.9,
-      "pps": 1.9,
-      "afgPct": 82,
-      "maxPrepsDisplayedPercentages": {
-        "fgPct": 79,
-        "tpPct": 100,
-        "ftPct": 100,
-        "twoFgPct": 77
-      }
-    },
-    {
-      "date": "2026-11-20",
-      "opponent": "Southland Christian",
-      "homeAway": "away",
-      "status": "final",
-      "result": "W",
-      "teamScore": 92,
-      "oppScore": 61,
-      "statsStatus": "complete",
-      "min": 24,
-      "pts": 34,
-      "reb": 18,
-      "oreb": 8,
-      "ast": 4,
-      "stl": 5,
-      "blk": 1,
-      "fgm": 15,
-      "fga": 21,
-      "fgPct": 71.4,
-      "tpm": 0,
-      "tpa": 1,
-      "tpPct": 0,
-      "ftm": 4,
-      "fta": 4,
-      "ftPct": 100,
-      "twoFgm": 15,
-      "twoFga": 20,
-      "twoFgPct": 75,
-      "pps": 1.6,
-      "afgPct": 71,
-      "maxPrepsDisplayedPercentages": {
-        "fgPct": 71,
-        "tpPct": 0,
-        "ftPct": 100,
-        "twoFgPct": 75
-      }
-    },
-    {
-      "date": "2026-11-16",
-      "opponent": "International Community",
-      "homeAway": "home",
-      "status": "final",
-      "result": "W",
-      "teamScore": 74,
-      "oppScore": 64,
-      "statsStatus": "partial",
-      "min": 32,
-      "pts": 28,
-      "reb": 7,
-      "blk": 3,
-      "fgm": 12,
-      "fga": 16,
-      "fgPct": 75,
-      "tpm": 1,
-      "tpa": 1,
-      "tpPct": 100,
-      "ftm": 3,
-      "fta": 5,
-      "ftPct": 60,
-      "twoFgm": 11,
-      "twoFga": 15,
-      "twoFgPct": 73.3,
-      "pps": 1.8,
-      "afgPct": 78,
-      "maxPrepsDisplayedPercentages": {
-        "fgPct": 75,
-        "tpPct": 100,
-        "ftPct": 60,
-        "twoFgPct": 73
-      }
+      "doubleDouble": false
     }
   ],
   "highlights": [
     "Player of the Game, Nov. 20 at Southland Christian (MaxPreps)",
     "Double-double on Nov. 20: 34 points and 18 rebounds (8 offensive)",
     "28 points, 7 rebounds and 3 blocks in the Nov. 16 season opener (74–64)",
-    "26 points in 32 minutes on Nov. 30 against Harmony (78–72), shooting 11/14 from the field and 3/3 from the free-throw line",
-    "Scored at least 26 points in each of the first three games; 88 total points",
-    "Scoring season high through three games: 34 points. Previously reported highs through two games: 18 rebounds, 5 steals, 3 blocks",
-    "Previously reported team leader in points, rebounds, steals, blocks and field goal percentage (MaxPreps team stats; not reverified in the supplied shooting screenshots)"
+    "Double-double on Nov. 30 vs Harmony: 26 points and 14 rebounds in 32 minutes (78–72 W).",
+    "Double-double on Dec. 1 at Altamonte Christian: 32 points, 10 rebounds, 5 assists, 5 steals and 3 blocks in 26 minutes (85–76 W).",
+    "Scored at least 26 points in all four games; 120 total points and three double-doubles.",
+    "Scoring season high: 34 points; rebounding season high: 18.",
+    "Team leader in points, rebounds, steals, blocks and field goal percentage; second in assists and free throw percentage (MaxPreps, Dec. 1)."
   ],
   "rankings": {
     "asOf": "2026-11-24",
@@ -199,7 +30,7 @@
         "scope": "Florida Division 1A"
       }
     ],
-    "disclaimer": "These are high school rankings, not NCAA recruiting rankings. Historical snapshot; not reverified on Nov. 30."
+    "disclaimer": "High school rankings, not NCAA recruiting rankings. Historical snapshot; not reverified on Dec. 1."
   },
   "sources": [
     {
@@ -228,18 +59,51 @@
     },
     {
       "label": "Nov. 30 recap",
-      "url": "https://www.maxpreps.com/news/0CcKnLVz-Ey7q9l2wOABQw/basketball-recap-city-of-life-christian-academy-beats-harmony-for-its-third-straight-victory--how-to-watch.htm"
+      "url": "https://www.maxpreps.com/news/0CcKnLVz-Ey7q9l2wOABQw/basketball-recap-city-of-life-christian-academys-seniors-lead-the-way--how-to-watch.htm"
+    },
+    {
+      "label": "Dec. 1 box score — individual statistics",
+      "url": "https://www.maxpreps.com/fl/basketball/game/altamonte-christian-altamonte-springs-vs-city-of-life-christian-academy-kissimmee/12-1-2026/?c=74f9b888-d2db-4cc3-90b5-7730460d27eb&tab=Stats"
+    },
+    {
+      "label": "Nov. 30 individual game report",
+      "url": "https://www.maxpreps.com/news/_A4T-70Ie0q3opSagXLepQ/lenuel-narvaez-game-report-vs-harmony--how-to-watch.htm"
     }
   ],
   "verification": {
     "shooting": {
-      "asOf": "2026-11-30",
-      "basis": "User-supplied MaxPreps Shooting (1) and Shooting (2) screenshots"
+      "asOf": "2026-12-01",
+      "basis": "Nov. 30 verified prior JSON and Dec. 1 MaxPreps box score; percentages calculated from four game logs; FG% and FT% rounded display cross-checked against team leaders."
     },
     "otherStats": {
-      "gamesIncluded": 2,
-      "basis": "Previously supplied JSON; not independently reverified"
+      "gamesIncluded": 4,
+      "basis": "MaxPreps athlete season averages and team leader totals. Minutes, offensive/defensive rebounds, turnovers and fouls totals derived from four-game published averages and integer count constraints. Dec. 1 individual box score verified; Harmony rebounds verified in game report. Historical game log retains unverified fields as missing."
     },
-    "sourceLinks": "Preserved from original JSON; not independently reopened for this update."
+    "sourceLinks": "Updated sources for current season averages, schedule, team leaders and Dec. 1 game. Historical rankings retained; not refreshed."
+  },
+  "per32": {
+    "pts": 33.7,
+    "ast": 3.1,
+    "reb": 13.8,
+    "stl": 3.6,
+    "blk": 2.8,
+    "to": 2.8,
+    "pf": 2.5
+  },
+  "miscTotals": {
+    "astTo": 1.1,
+    "stlTo": 1.3,
+    "stlPf": 1.44,
+    "blkPf": 1.11
+  },
+  "teamLeaders": {
+    "asOf": "2026-12-01",
+    "ppg": 1,
+    "rpg": 1,
+    "spg": 1,
+    "bpg": 1,
+    "fgPct": 1,
+    "apg": 2,
+    "ftPct": 2
   }
 }
