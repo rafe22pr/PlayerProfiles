@@ -3,20 +3,286 @@
   "season": "2026-27",
   "timezone": "America/New_York",
   "scheduleUrl": "https://www.maxpreps.com/fl/kissimmee/city-of-life-christian-academy-warriors/basketball/schedule/",
-  "lastVerified": "2026-10-10",
+  "lastVerified": "2026-12-02",
   "sourceName": "MaxPreps",
   "games": [
-    { "date": "2026-11-30", "time": "19:30", "opponent": "Harmony", "homeAway": "home", "venue": { "name": "City of Life Christian Academy", "address": "2874 E Irlo Bronson Memorial Hwy, Kissimmee, FL 34744" }, "streamUrl": null, "status": "scheduled" },
-    { "date": "2026-12-01", "time": "19:30", "opponent": "Altamonte Christian", "homeAway": "away", "venue": { "name": "Altamonte Christian School", "address": "601 Palm Springs Dr, Altamonte Springs, FL 32701" }, "streamUrl": null, "status": "scheduled" },
-    { "date": "2026-12-08", "time": "19:00", "opponent": "Legacy Charter", "homeAway": "away", "venue": { "name": "Legacy Charter School", "address": "1550 E Crown Point Rd, Ocoee, FL 34787" }, "streamUrl": null, "status": "scheduled" },
-    { "date": "2026-12-10", "time": "19:30", "opponent": "Life Christian Academy", "homeAway": "away", "venue": { "name": "Life Christian Academy", "address": "2269 Partin Settlement Rd, Kissimmee, FL 34744" }, "streamUrl": null, "status": "scheduled" },
-    { "date": "2026-12-11", "time": "19:00", "opponent": "Osceola", "homeAway": "away", "venue": { "name": "Osceola High School", "address": "420 S Thacker Ave, Kissimmee, FL 34741" }, "streamUrl": null, "status": "scheduled" },
-    { "date": "2026-12-15", "time": "19:30", "opponent": "Pathways", "homeAway": "home", "venue": { "name": "City of Life Christian Academy", "address": "2874 E Irlo Bronson Memorial Hwy, Kissimmee, FL 34744" }, "streamUrl": null, "status": "scheduled" },
-    { "date": "2026-12-17", "time": "19:30", "opponent": "Tohopekaliga", "homeAway": "home", "venue": { "name": "City of Life Christian Academy", "address": "2874 E Irlo Bronson Memorial Hwy, Kissimmee, FL 34744" }, "streamUrl": null, "status": "scheduled" },
-    { "date": "2026-12-19", "time": null, "opponent": "TBA", "homeAway": "neutral", "venue": null, "streamUrl": null, "status": "scheduled", "note": "Tampa Bay Christmas Invitational" },
-    { "date": "2027-01-04", "time": "19:30", "opponent": "Gateway", "homeAway": "home", "venue": { "name": "City of Life Christian Academy", "address": "2874 E Irlo Bronson Memorial Hwy, Kissimmee, FL 34744" }, "streamUrl": null, "status": "scheduled" },
-    { "date": "2027-01-08", "time": "19:00", "opponent": "Foundation Academy", "homeAway": "away", "venue": { "name": "Foundation Academy" }, "streamUrl": null, "status": "scheduled" },
-    { "date": "2027-01-26", "time": "19:30", "opponent": "All Saints' Academy", "homeAway": "away", "venue": { "name": "All Saints' Academy" }, "streamUrl": null, "status": "scheduled" },
-    { "date": "2027-01-28", "time": "19:30", "opponent": "Victory Christian Academy", "homeAway": "away", "venue": { "name": "Victory Christian Academy" }, "streamUrl": null, "status": "scheduled" }
+    {
+      "date": "2026-11-16",
+      "time": "19:30",
+      "opponent": "International Community",
+      "homeAway": "home",
+      "venue": {
+        "name": "City of Life Christian Academy",
+        "address": "2874 E Irlo Bronson Memorial Hwy, Kissimmee, FL 34744"
+      },
+      "streamUrl": null,
+      "status": "completed",
+      "result": {
+        "outcome": "W",
+        "teamScore": 74,
+        "opponentScore": 64
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "time": "18:30",
+      "opponent": "Southland Christian",
+      "homeAway": "away",
+      "venue": {
+        "name": "Southland Christian"
+      },
+      "streamUrl": null,
+      "status": "completed",
+      "result": {
+        "outcome": "W",
+        "teamScore": 92,
+        "opponentScore": 61
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "time": "19:30",
+      "opponent": "Harmony",
+      "homeAway": "home",
+      "venue": {
+        "name": "City of Life Christian Academy",
+        "address": "2874 E Irlo Bronson Memorial Hwy, Kissimmee, FL 34744"
+      },
+      "streamUrl": null,
+      "status": "completed",
+      "result": {
+        "outcome": "W",
+        "teamScore": 78,
+        "opponentScore": 72
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "time": "19:30",
+      "opponent": "Altamonte Christian",
+      "homeAway": "away",
+      "venue": {
+        "name": "Altamonte Christian School",
+        "address": "601 Palm Springs Dr, Altamonte Springs, FL 32701"
+      },
+      "streamUrl": null,
+      "status": "completed",
+      "result": {
+        "outcome": "W",
+        "teamScore": 85,
+        "opponentScore": 76
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "time": "19:30",
+      "opponent": "Rockledge",
+      "homeAway": "away",
+      "venue": {
+        "name": "Rockledge"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "19:30",
+      "opponent": "Legacy Charter",
+      "homeAway": "away",
+      "venue": {
+        "name": "Legacy Charter School",
+        "address": "1550 E Crown Point Rd, Ocoee, FL 34787"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "19:30",
+      "opponent": "Life Christian Academy",
+      "homeAway": "away",
+      "venue": {
+        "name": "Life Christian Academy",
+        "address": "2269 Partin Settlement Rd, Kissimmee, FL 34744"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "19:30",
+      "opponent": "Osceola",
+      "homeAway": "away",
+      "venue": {
+        "name": "Osceola High School",
+        "address": "420 S Thacker Ave, Kissimmee, FL 34741"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "19:30",
+      "opponent": "Tohopekaliga",
+      "homeAway": "home",
+      "venue": {
+        "name": "City of Life Christian Academy",
+        "address": "2874 E Irlo Bronson Memorial Hwy, Kissimmee, FL 34744"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-18",
+      "time": null,
+      "opponent": "Wekiva",
+      "homeAway": "neutral",
+      "venue": null,
+      "streamUrl": null,
+      "status": "scheduled",
+      "note": "Tournament"
+    },
+    {
+      "date": "2026-12-19",
+      "time": "17:00",
+      "opponent": "Nazareth",
+      "homeAway": "neutral",
+      "venue": null,
+      "streamUrl": null,
+      "status": "scheduled",
+      "note": "Tournament"
+    },
+    {
+      "date": "2026-12-21",
+      "time": null,
+      "opponent": "TBA",
+      "homeAway": "neutral",
+      "venue": null,
+      "streamUrl": null,
+      "status": "scheduled",
+      "note": "Tampa Bay Christmas Invitational"
+    },
+    {
+      "date": "2026-12-22",
+      "time": null,
+      "opponent": "TBA",
+      "homeAway": "neutral",
+      "venue": null,
+      "streamUrl": null,
+      "status": "scheduled",
+      "note": "Tampa Bay Christmas Invitational"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "09:00",
+      "opponent": "Peters Township",
+      "homeAway": "home",
+      "venue": null,
+      "streamUrl": null,
+      "status": "scheduled",
+      "note": "Physical venue TBA"
+    },
+    {
+      "date": "2026-12-29",
+      "time": null,
+      "opponent": "TBA",
+      "homeAway": "neutral",
+      "venue": null,
+      "streamUrl": null,
+      "status": "scheduled",
+      "note": "KSA Holiday Tournament"
+    },
+    {
+      "date": "2026-12-30",
+      "time": null,
+      "opponent": "TBA",
+      "homeAway": "neutral",
+      "venue": null,
+      "streamUrl": null,
+      "status": "scheduled",
+      "note": "KSA Holiday Tournament"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "19:30",
+      "opponent": "Gateway",
+      "homeAway": "home",
+      "venue": {
+        "name": "City of Life Christian Academy",
+        "address": "2874 E Irlo Bronson Memorial Hwy, Kissimmee, FL 34744"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "19:00",
+      "opponent": "Foundation Academy",
+      "homeAway": "away",
+      "venue": {
+        "name": "Foundation Academy"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-12",
+      "time": "19:30",
+      "opponent": "Lake Mary Prep",
+      "homeAway": "home",
+      "venue": {
+        "name": "City of Life Christian Academy",
+        "address": "2874 E Irlo Bronson Memorial Hwy, Kissimmee, FL 34744"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-21",
+      "time": "19:00",
+      "opponent": "Lake Nona",
+      "homeAway": "home",
+      "venue": {
+        "name": "City of Life Christian Academy",
+        "address": "2874 E Irlo Bronson Memorial Hwy, Kissimmee, FL 34744"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-22",
+      "time": "19:30",
+      "opponent": "Southland Christian",
+      "homeAway": "home",
+      "venue": {
+        "name": "City of Life Christian Academy",
+        "address": "2874 E Irlo Bronson Memorial Hwy, Kissimmee, FL 34744"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-26",
+      "time": "19:30",
+      "opponent": "All Saints' Academy",
+      "homeAway": "home",
+      "venue": {
+        "name": "City of Life Christian Academy",
+        "address": "2874 E Irlo Bronson Memorial Hwy, Kissimmee, FL 34744"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-28",
+      "time": "19:30",
+      "opponent": "Victory Christian Academy",
+      "homeAway": "away",
+      "venue": {
+        "name": "Victory Christian Academy"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    }
   ]
 }
