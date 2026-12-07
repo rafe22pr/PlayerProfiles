@@ -1,0 +1,326 @@
+{
+  "team": "Sachse Mustangs Varsity Boys Basketball",
+  "season": "2026-27",
+  "timezone": "America/Chicago",
+  "scheduleUrl": "https://www.maxpreps.com/tx/sachse/sachse-mustangs/basketball/schedule/",
+  "lastVerified": "2026-12-06",
+  "sourceName": "MaxPreps",
+  "games": [
+    {
+      "date": "2026-11-13",
+      "time": "15:00",
+      "opponent": "Richland",
+      "homeAway": "away",
+      "venue": {
+        "name": null
+      },
+      "streamUrl": null,
+      "status": "completed",
+      "result": {
+        "outcome": "L",
+        "teamScore": 64,
+        "opponentScore": 74
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "time": "19:00",
+      "opponent": "North Mesquite",
+      "homeAway": "away",
+      "venue": {
+        "name": null
+      },
+      "streamUrl": null,
+      "status": "completed",
+      "result": {
+        "outcome": "L",
+        "teamScore": 54,
+        "opponentScore": 56
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "time": "18:00",
+      "opponent": "Highland Park",
+      "homeAway": "away",
+      "venue": {
+        "name": null
+      },
+      "streamUrl": null,
+      "status": "completed",
+      "result": {
+        "outcome": "L",
+        "teamScore": 38,
+        "opponentScore": 78
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "time": "10:15",
+      "opponent": "Emerson",
+      "homeAway": "neutral",
+      "venue": {
+        "name": null
+      },
+      "streamUrl": null,
+      "status": "completed",
+      "result": {
+        "outcome": "W",
+        "teamScore": 53,
+        "opponentScore": 48
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "time": "16:30",
+      "opponent": "Berkner",
+      "homeAway": "neutral",
+      "venue": {
+        "name": null
+      },
+      "streamUrl": null,
+      "status": "completed",
+      "result": {
+        "outcome": "W",
+        "teamScore": 60,
+        "opponentScore": 40
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "time": "17:45",
+      "opponent": "Liberty",
+      "homeAway": "neutral",
+      "venue": {
+        "name": null
+      },
+      "streamUrl": null,
+      "status": "completed",
+      "result": {
+        "outcome": "L",
+        "teamScore": 34,
+        "opponentScore": 48
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "time": "19:00",
+      "opponent": "McKinney Boyd",
+      "homeAway": "home",
+      "venue": {
+        "name": "Sachse High School"
+      },
+      "streamUrl": null,
+      "status": "completed",
+      "result": {
+        "outcome": "L",
+        "teamScore": 55,
+        "opponentScore": 77
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "time": "14:30",
+      "opponent": "Southlake Carroll",
+      "homeAway": "neutral",
+      "venue": {
+        "name": null
+      },
+      "streamUrl": null,
+      "status": "completed",
+      "result": {
+        "outcome": "L",
+        "teamScore": 45,
+        "opponentScore": 49
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "time": "19:00",
+      "opponent": "The Colony",
+      "homeAway": "home",
+      "venue": {
+        "name": "Sachse High School"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "19:00",
+      "opponent": "Rock Hill",
+      "homeAway": "home",
+      "venue": {
+        "name": "Sachse High School"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "19:15",
+      "opponent": "Creekview",
+      "homeAway": "away",
+      "venue": {
+        "name": null
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "19:30",
+      "opponent": "South Garland",
+      "homeAway": "away",
+      "venue": {
+        "name": null
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "14:30",
+      "opponent": "North Garland",
+      "homeAway": "away",
+      "venue": {
+        "name": null
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "10:30",
+      "opponent": "Forney",
+      "homeAway": "neutral",
+      "venue": {
+        "name": null
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "19:30",
+      "opponent": "Lakeview Centennial",
+      "homeAway": "home",
+      "venue": {
+        "name": "Sachse High School"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "19:00",
+      "opponent": "Wylie East",
+      "homeAway": "away",
+      "venue": {
+        "name": null
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-12",
+      "time": "19:30",
+      "opponent": "Garland",
+      "homeAway": "home",
+      "venue": {
+        "name": "Sachse High School"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-15",
+      "time": "19:30",
+      "opponent": "Wylie",
+      "homeAway": "home",
+      "venue": {
+        "name": "Sachse High School"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-19",
+      "time": "19:30",
+      "opponent": "Rowlett",
+      "homeAway": "away",
+      "venue": {
+        "name": null
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-22",
+      "time": "19:30",
+      "opponent": "South Garland",
+      "homeAway": "home",
+      "venue": {
+        "name": "Sachse High School"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-26",
+      "time": "19:30",
+      "opponent": "North Garland",
+      "homeAway": "home",
+      "venue": {
+        "name": "Sachse High School"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-01-29",
+      "time": "19:30",
+      "opponent": "Lakeview Centennial",
+      "homeAway": "away",
+      "venue": {
+        "name": null
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-05",
+      "time": "19:30",
+      "opponent": "Garland",
+      "homeAway": "away",
+      "venue": {
+        "name": null
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-09",
+      "time": "19:00",
+      "opponent": "Wylie",
+      "homeAway": "away",
+      "venue": {
+        "name": null
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-12",
+      "time": "19:30",
+      "opponent": "Rowlett",
+      "homeAway": "home",
+      "venue": {
+        "name": "Sachse High School"
+      },
+      "streamUrl": null,
+      "status": "scheduled"
+    }
+  ],
+  "verificationNote": "Team calendar only; individual participation not established. Unresolved past Highland Park listing on Nov 17 omitted; Nov 20 final included."
+}

@@ -1,0 +1,68 @@
+{
+  "player": "Samuel Ortiz Santiago",
+  "team": "Sachse Mustangs Varsity Boys Basketball",
+  "season": "2026-27",
+  "lastVerified": "2026-12-06",
+  "statsEnteredBy": null,
+  "teamRecord": {
+    "wins": 2,
+    "losses": 6,
+    "gamesPlayed": 8,
+    "winPct": 25,
+    "districtWins": 0,
+    "districtLosses": 0,
+    "pointsFor": 403,
+    "pointsAgainst": 470
+  },
+  "statGames": {
+    "included": null,
+    "teamGames": 8,
+    "shooting": null,
+    "rebounds": null,
+    "assists": null,
+    "steals": null,
+    "blocks": null
+  },
+  "averages": {
+    "ppg": null,
+    "mpg": null,
+    "rpg": null,
+    "spg": null,
+    "bpg": null,
+    "apg": null
+  },
+  "totals": {
+    "pts": null,
+    "reb": null,
+    "ast": null,
+    "stl": null,
+    "blk": null
+  },
+  "shooting": {
+    "fgm": null,
+    "fga": null,
+    "fgPct": null,
+    "tpm": null,
+    "tpa": null,
+    "tpPct": null,
+    "ftm": null,
+    "fta": null,
+    "ftPct": null
+  },
+  "games": [],
+  "highlights": [],
+  "rankings": {
+    "items": []
+  },
+  "gameLogNote": "Individual statistics and participation not verified. Team record is not individual performance. Null means unknown, not zero.",
+  "sources": [
+    {
+      "label": "MaxPreps athlete profile",
+      "url": "https://www.maxpreps.com/tx/sachse/sachse-mustangs/athletes/samuel-ortiz-santiago/?careerid=btgtc9obe15vf"
+    },
+    {
+      "label": "MaxPreps team schedule and record",
+      "url": "https://www.maxpreps.com/tx/sachse/sachse-mustangs/basketball/schedule/"
+    }
+  ]
+}
