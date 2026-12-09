@@ -80,7 +80,7 @@
     "afgPct": 69,
     "maxPrepsDisplayedPercentages": {
       "fgPct": 66,
-      "tpPct": 63,
+      "tpPct": 62,
       "ftPct": 81,
       "twoFgPct": 67
     }
@@ -468,7 +468,7 @@
   "verification": {
     "shooting": {
       "asOf": "2026-12-09",
-      "basis": "Prior Dec. 4 aggregate plus Dec. 8 MaxPreps box score. Six-game district leaderboard confirms 161 points, 67/101 FG, five three-pointers and 22 free throws. Percentages calculated from counts."
+      "basis": "Prior Dec. 4 aggregate plus Dec. 8 MaxPreps box score. Six-game district leaderboard confirms 161 points, 67/101 FG, five three-pointers and 22 free throws. Percentages calculated from counts. District leaderboard displays 62% for 3PT; exact calculated rate is 62.5%. The 2FG whole-percent value is calculated, not independently reverified."
     },
     "otherStats": {
       "gamesIncluded": 6,
