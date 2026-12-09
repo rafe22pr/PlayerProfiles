@@ -2,91 +2,149 @@
   "player": "Lenuel Narváez",
   "team": "City of Life Christian Academy Warriors, Varsity Boys Basketball",
   "season": "2026-27",
-  "lastVerified": "2026-12-04",
+  "lastVerified": "2026-12-09",
   "statsEnteredBy": "coach",
   "teamRecord": {
-    "wins": 5,
+    "wins": 6,
     "losses": 0,
-    "gamesPlayed": 5,
+    "gamesPlayed": 6,
     "winPct": 100,
-    "streak": 5,
-    "districtWins": 1,
+    "streak": 6,
+    "districtWins": 2,
     "districtLosses": 0,
     "homeWins": 2,
-    "awayWins": 3,
-    "pointsFor": 391,
-    "pointsAgainst": 327
+    "awayWins": 4,
+    "pointsFor": 471,
+    "pointsAgainst": 387
   },
   "statGames": {
-    "included": 5,
-    "teamGames": 5,
-    "shooting": 5,
-    "rebounds": 5,
-    "assists": 5,
-    "steals": 5,
-    "blocks": 5
+    "included": 6,
+    "teamGames": 6,
+    "shooting": 6,
+    "rebounds": 6,
+    "assists": 6,
+    "steals": 6,
+    "blocks": 6
   },
   "averages": {
-    "ppg": 27.8,
-    "mpg": 29.2,
-    "rpg": 11.8,
-    "spg": 3.4,
-    "bpg": 2.4,
-    "apg": 2.4,
-    "drpg": 7.2,
-    "orpg": 4.6,
-    "tpg": 2.6,
-    "pfpg": 2
+    "ppg": 26.8,
+    "mpg": 29.3,
+    "rpg": 11.3,
+    "spg": 3,
+    "bpg": 2.5,
+    "apg": 2.2,
+    "drpg": 6.8,
+    "orpg": 4.5,
+    "tpg": 2.2,
+    "pfpg": 1.8
   },
   "averageGames": {
-    "ppg": 5,
-    "mpg": 5,
-    "rpg": 5,
-    "spg": 5,
-    "bpg": 5,
-    "apg": 5,
-    "drpg": 5,
-    "orpg": 5,
-    "tpg": 5,
-    "pfpg": 5
+    "ppg": 6,
+    "mpg": 6,
+    "rpg": 6,
+    "spg": 6,
+    "bpg": 6,
+    "apg": 6,
+    "drpg": 6,
+    "orpg": 6,
+    "tpg": 6,
+    "pfpg": 6
   },
   "totals": {
-    "min": 146,
-    "pts": 139,
-    "reb": 59,
-    "oreb": 23,
-    "dreb": 36,
-    "ast": 12,
-    "stl": 17,
-    "blk": 12,
+    "min": 176,
+    "pts": 161,
+    "reb": 68,
+    "oreb": 27,
+    "dreb": 41,
+    "ast": 13,
+    "stl": 18,
+    "blk": 15,
     "to": 13,
-    "pf": 10,
+    "pf": 11,
     "doubleDoubles": 4
   },
   "shooting": {
-    "fgm": 58,
-    "fga": 89,
-    "fgPct": 65.2,
-    "tpm": 4,
-    "tpa": 7,
-    "tpPct": 57.1,
-    "ftm": 19,
-    "fta": 24,
-    "ftPct": 79.2,
-    "twoFgm": 54,
-    "twoFga": 82,
-    "twoFgPct": 65.9,
+    "fgm": 67,
+    "fga": 101,
+    "fgPct": 66.3,
+    "tpm": 5,
+    "tpa": 8,
+    "tpPct": 62.5,
+    "ftm": 22,
+    "fta": 27,
+    "ftPct": 81.5,
+    "twoFgm": 62,
+    "twoFga": 93,
+    "twoFgPct": 66.7,
     "pps": 1.6,
-    "afgPct": 67,
+    "afgPct": 69,
     "maxPrepsDisplayedPercentages": {
-      "fgPct": 65,
-      "tpPct": 57,
-      "ftPct": 79,
-      "twoFgPct": 66
+      "fgPct": 66,
+      "tpPct": 63,
+      "ftPct": 81,
+      "twoFgPct": 67
     }
   },
-  "gameLogNote": "Season averages cover five games. Missing historical game-log values are unavailable or not individually reverified, not zero. Season totals use the prior verified aggregate plus the Dec. 3 box score.",
+  "gameLogNote": "Season averages cover six games. Missing historical game-log values are unavailable or not individually reverified, not zero. Season totals use the prior aggregate plus the Dec. 8 box score; the Dec. 8 zero turnovers is inferred from the team total.",
   "games": [
+    {
+      "date": "2026-12-08",
+      "opponent": "Legacy Charter",
+      "homeAway": "away",
+      "status": "final",
+      "result": "W",
+      "teamScore": 80,
+      "oppScore": 60,
+      "statsStatus": "complete",
+      "min": 30,
+      "pts": 22,
+      "reb": 9,
+      "oreb": 4,
+      "dreb": 5,
+      "ast": 1,
+      "stl": 1,
+      "blk": 3,
+      "to": 0,
+      "pf": 1,
+      "fgm": 9,
+      "fga": 12,
+      "tpm": 1,
+      "tpa": 1,
+      "ftm": 3,
+      "fta": 3,
+      "twoFgm": 8,
+      "twoFga": 11,
+      "fgPct": 75,
+      "tpPct": 100,
+      "ftPct": 100,
+      "twoFgPct": 72.7,
+      "pps": 1.8,
+      "afgPct": 79,
+      "maxPrepsDisplayedPercentages": {
+        "fgPct": 75,
+        "tpPct": 100,
+        "ftPct": 100,
+        "twoFgPct": 73
+      },
+      "doubleDouble": false,
+      "miscTotals": {
+        "astTo": null,
+        "stlTo": null,
+        "stlPf": 1,
+        "blkPf": 3
+      },
+      "per32": {
+        "pts": 23.5,
+        "ast": 1.1,
+        "reb": 9.6,
+        "stl": 1.1,
+        "blk": 3.2,
+        "to": 0,
+        "pf": 1.1
+      },
+      "sourceUrl": "https://www.maxpreps.com/fl/basketball/game/city-of-life-christian-academy-kissimmee-vs-legacy-charter-ocoee/12-8-2026/?c=a18090d7-d3fe-45e5-bbcc-30bbee671440&tab=Stats",
+      "verificationNote": "Individual TO cell is blank; zero inferred because other players account for all 14 team turnovers. Ratios with zero denominator are null."
+    },
     {
       "date": "2026-12-03",
       "opponent": "Rockledge",
@@ -322,8 +380,9 @@
     "Double-double on Dec. 1 at Altamonte Christian: 32 points, 10 rebounds, 5 assists, 5 steals and 3 blocks in 26 minutes (85–76 W).",
     "Scoring season high: 34 points; rebounding season high: 18.",
     "Double-double on Dec. 3 at Rockledge: 19 points, 10 rebounds (6 offensive), 4 steals and 2 blocks in 32 minutes (62–54 W).",
-    "Four consecutive double-doubles; 139 points and 59 rebounds through five games.",
-    "No. 1 in scoring (PPG) in Florida 1A District 7, MaxPreps checked Dec. 4."
+    "Dec. 8 at Legacy Charter: 22 points, 9 rebounds and 3 blocks in 30 minutes; 9/12 FG, 1/1 3PT and 3/3 FT (80–60 W).",
+    "Four double-doubles in six games, including four consecutive games Nov. 20 through Dec. 3; 161 points and 68 rebounds.",
+    "No. 1 in scoring (26.8 PPG) in Florida 1A District 7, MaxPreps checked Dec. 9."
   ],
   "rankings": {
     "asOf": "2026-11-24",
@@ -332,7 +391,7 @@
         "rank": 1,
         "category": "Scoring",
         "scope": "Florida 1A District 7",
-        "verifiedAsOf": "2026-12-04",
+        "verifiedAsOf": "2026-12-09",
         "sourceUrl": "https://www.maxpreps.com/fl/basketball/26-27/district/1a-district-7/stat-leaders/scoring/ppg/?leagueid=45c9e469-dec7-421f-a8ac-ccab2778519b"
       },
       {
@@ -346,7 +405,7 @@
         "scope": "Florida Division 1A"
       }
     ],
-    "disclaimer": "High school statistics rankings, not NCAA recruiting rankings. District scoring rank reverified Dec. 4; other entries remain historical Nov. 24 snapshots."
+    "disclaimer": "High school statistics rankings, not NCAA recruiting rankings. District scoring rank reverified Dec. 9; other entries remain historical Nov. 24 snapshots."
   },
   "sources": [
     {
@@ -392,34 +451,47 @@
     {
       "label": "Florida 1A District 7 scoring leaders — Dec. 4",
       "url": "https://www.maxpreps.com/fl/basketball/26-27/district/1a-district-7/stat-leaders/scoring/ppg/?leagueid=45c9e469-dec7-421f-a8ac-ccab2778519b"
+    },
+    {
+      "label": "Dec. 8 box score — individual statistics",
+      "url": "https://www.maxpreps.com/fl/basketball/game/city-of-life-christian-academy-kissimmee-vs-legacy-charter-ocoee/12-8-2026/?c=a18090d7-d3fe-45e5-bbcc-30bbee671440&tab=Stats"
+    },
+    {
+      "label": "Florida 1A District 7 scoring leaders — Dec. 9",
+      "url": "https://www.maxpreps.com/fl/basketball/26-27/district/1a-district-7/stat-leaders/scoring/ppg/?leagueid=45c9e469-dec7-421f-a8ac-ccab2778519b"
+    },
+    {
+      "label": "Dec. 8 individual game report",
+      "url": "https://www.maxpreps.com/news/4QCBxQeCHk-bWITo2FJx3Q/lenuel-narvaez-game-report-%40-legacy-charter--how-to-watch.htm"
     }
   ],
   "verification": {
     "shooting": {
-      "asOf": "2026-12-04",
-      "basis": "Prior Dec. 1 aggregate plus Dec. 3 MaxPreps box score. District scoring leaderboard independently confirms 139 points, 58/89 FG, four three-pointers and 19 free throws. Percentages calculated from counts."
+      "asOf": "2026-12-09",
+      "basis": "Prior Dec. 4 aggregate plus Dec. 8 MaxPreps box score. Six-game district leaderboard confirms 161 points, 67/101 FG, five three-pointers and 22 free throws. Percentages calculated from counts."
     },
     "otherStats": {
-      "gamesIncluded": 5,
-      "basis": "Prior Dec. 1 aggregate plus complete Dec. 3 box score. Prior aggregate includes some inferred counts and incomplete historical rows as documented in previous revision."
+      "gamesIncluded": 6,
+      "basis": "Prior Dec. 4 aggregate plus Dec. 8 box score. Prior aggregate includes inferred counts and incomplete historical rows. Dec. 8 turnovers inferred as zero from all other players accounting for team total of 14."
     },
-    "sourceLinks": "Dec. 3 box score and Dec. 4 district scoring leaderboard added. Team leader snapshot remains dated Dec. 1; other historical rankings unchanged.",
-    "scoreNote": "Earlier automated MaxPreps recaps contained conflicting 54–49 result. Current final game page and individual box score both show City of Life 62–54 Rockledge and 5–0 record; used current box score."
+    "sourceLinks": "Dec. 8 box score, individual game report and Dec. 9 district scoring leaderboard added. Team leader snapshot and other historical rankings unchanged.",
+    "scoreNote": "Earlier automated MaxPreps recaps contained conflicting 54–49 result. Current final game page and individual box score both show City of Life 62–54 Rockledge and 5–0 record; used current box score.",
+    "latestGameScore": "Dec. 8 final game page and scoring recap both confirm 80–60 away district win; older schedule/team snapshots still show five games."
   },
   "per32": {
-    "pts": 30.5,
-    "ast": 2.6,
-    "reb": 12.9,
-    "stl": 3.7,
-    "blk": 2.6,
-    "to": 2.8,
-    "pf": 2.2
+    "pts": 29.3,
+    "ast": 2.4,
+    "reb": 12.4,
+    "stl": 3.3,
+    "blk": 2.7,
+    "to": 2.4,
+    "pf": 2
   },
   "miscTotals": {
-    "astTo": 0.92,
-    "stlTo": 1.31,
-    "stlPf": 1.7,
-    "blkPf": 1.2
+    "astTo": 1,
+    "stlTo": 1.38,
+    "stlPf": 1.64,
+    "blkPf": 1.36
   },
   "teamLeaders": {
     "asOf": "2026-12-01",
