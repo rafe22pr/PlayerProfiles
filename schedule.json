@@ -3,7 +3,7 @@
   "season": "2026-27",
   "timezone": "America/New_York",
   "scheduleUrl": "https://www.maxpreps.com/fl/kissimmee/city-of-life-christian-academy-warriors/basketball/schedule/",
-  "lastVerified": "2026-12-02",
+  "lastVerified": "2026-12-11",
   "sourceName": "MaxPreps",
   "games": [
     {
@@ -82,7 +82,12 @@
         "name": "Rockledge"
       },
       "streamUrl": null,
-      "status": "scheduled"
+      "status": "completed",
+      "result": {
+        "outcome": "W",
+        "teamScore": 62,
+        "opponentScore": 54
+      }
     },
     {
       "date": "2026-12-08",
@@ -94,7 +99,12 @@
         "address": "1550 E Crown Point Rd, Ocoee, FL 34787"
       },
       "streamUrl": null,
-      "status": "scheduled"
+      "status": "completed",
+      "result": {
+        "outcome": "W",
+        "teamScore": 80,
+        "opponentScore": 60
+      }
     },
     {
       "date": "2026-12-10",
@@ -106,7 +116,12 @@
         "address": "2269 Partin Settlement Rd, Kissimmee, FL 34744"
       },
       "streamUrl": null,
-      "status": "scheduled"
+      "status": "completed",
+      "result": {
+        "outcome": "W",
+        "teamScore": 81,
+        "opponentScore": 53
+      }
     },
     {
       "date": "2026-12-11",
