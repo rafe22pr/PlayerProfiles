@@ -3,7 +3,7 @@
   "season": "2026-27",
   "timezone": "America/New_York",
   "scheduleUrl": "https://www.maxpreps.com/fl/kissimmee/city-of-life-christian-academy-warriors/basketball/schedule/",
-  "lastVerified": "2026-12-11",
+  "lastVerified": "2026-12-12",
   "sourceName": "MaxPreps",
   "games": [
     {
@@ -125,7 +125,7 @@
     },
     {
       "date": "2026-12-11",
-      "time": "19:30",
+      "time": "18:00",
       "opponent": "Osceola",
       "homeAway": "away",
       "venue": {
@@ -133,7 +133,12 @@
         "address": "420 S Thacker Ave, Kissimmee, FL 34741"
       },
       "streamUrl": null,
-      "status": "scheduled"
+      "status": "completed",
+      "result": {
+        "outcome": "W",
+        "teamScore": 66,
+        "opponentScore": 57
+      }
     },
     {
       "date": "2026-12-17",
@@ -149,7 +154,7 @@
     },
     {
       "date": "2026-12-18",
-      "time": null,
+      "time": "18:30",
       "opponent": "Wekiva",
       "homeAway": "neutral",
       "venue": null,
