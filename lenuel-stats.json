@@ -2,66 +2,66 @@
   "player": "Lenuel Narváez",
   "team": "City of Life Christian Academy Warriors, Varsity Boys Basketball",
   "season": "2026-27",
-  "lastVerified": "2026-12-11",
+  "lastVerified": "2026-12-12",
   "statsEnteredBy": "coach",
   "teamRecord": {
-    "wins": 7,
+    "wins": 8,
     "losses": 0,
-    "gamesPlayed": 7,
+    "gamesPlayed": 8,
     "winPct": 100,
-    "streak": 7,
+    "streak": 8,
     "districtWins": 3,
     "districtLosses": 0,
     "homeWins": 2,
-    "awayWins": 5,
-    "pointsFor": 552,
-    "pointsAgainst": 440
+    "awayWins": 6,
+    "pointsFor": 618,
+    "pointsAgainst": 497
   },
   "statGames": {
-    "included": 7,
-    "teamGames": 7,
+    "included": 8,
+    "teamGames": 8,
     "shooting": 7,
-    "rebounds": 7,
-    "assists": 7,
-    "steals": 7,
-    "blocks": 7
+    "rebounds": 8,
+    "assists": 8,
+    "steals": 8,
+    "blocks": 8
   },
   "averages": {
-    "ppg": 26.9,
-    "mpg": 29.1,
+    "ppg": 25.5,
+    "mpg": 29.5,
     "rpg": 11,
-    "spg": 2.9,
-    "bpg": 2.3,
-    "apg": 2.1,
-    "drpg": 6.3,
-    "orpg": 4.7,
+    "spg": 2.8,
+    "bpg": 2.8,
+    "apg": 1.9,
+    "drpg": 6.6,
+    "orpg": 4.4,
     "tpg": 2.3,
-    "pfpg": 1.6
+    "pfpg": 1.9
   },
   "averageGames": {
-    "ppg": 7,
-    "mpg": 7,
-    "rpg": 7,
-    "spg": 7,
-    "bpg": 7,
-    "apg": 7,
-    "drpg": 7,
-    "orpg": 7,
-    "tpg": 7,
-    "pfpg": 7
+    "ppg": 8,
+    "mpg": 8,
+    "rpg": 8,
+    "spg": 8,
+    "bpg": 8,
+    "apg": 8,
+    "drpg": 8,
+    "orpg": 8,
+    "tpg": 8,
+    "pfpg": 8
   },
   "totals": {
-    "min": 204,
-    "pts": 188,
-    "reb": 77,
-    "oreb": 33,
-    "dreb": 44,
+    "min": 236,
+    "pts": 204,
+    "reb": 88,
+    "oreb": 35,
+    "dreb": 53,
     "ast": 15,
-    "stl": 20,
-    "blk": 16,
-    "to": 16,
-    "pf": 11,
-    "doubleDoubles": 4
+    "stl": 22,
+    "blk": 22,
+    "to": 18,
+    "pf": 15,
+    "doubleDoubles": 5
   },
   "shooting": {
     "fgm": 78,
@@ -77,10 +77,69 @@
     "twoFga": 108,
     "twoFgPct": 66.7,
     "pps": 1.6,
-    "afgPct": 67
+    "afgPct": 67,
+    "currentSeasonDisplayed": {
+      "games": 8,
+      "fgPct": 64,
+      "ftPct": 76,
+      "sourceUrl": "https://www.maxpreps.com/fl/kissimmee/city-of-life-christian-academy-warriors/basketball/stats/",
+      "asOf": "2026-12-12"
+    }
   },
-  "gameLogNote": "Season averages cover seven games. Missing historical game-log values are unavailable or not individually reverified, not zero. Season totals use prior aggregate plus Dec. 10 box score. Dec. 8 turnovers and Dec. 10 personal fouls of zero are inferred from team totals.",
+  "gameLogNote": "Season averages cover eight coach-entered games; detailed shooting totals cover seven. Dec. 11 individual game counts are derived from season aggregate differences, pending direct box score verification; they assume no retroactive corrections. Earlier incomplete rows are preserved. Missing values are not zero.",
   "games": [
+    {
+      "date": "2026-12-11",
+      "opponent": "Osceola",
+      "homeAway": "away",
+      "status": "final",
+      "result": "W",
+      "teamScore": 66,
+      "oppScore": 57,
+      "statsStatus": "partial",
+      "doubleDouble": true,
+      "min": 32,
+      "pts": 16,
+      "reb": 11,
+      "oreb": 2,
+      "dreb": 9,
+      "ast": 0,
+      "stl": 2,
+      "blk": 6,
+      "to": 2,
+      "pf": 4,
+      "fgm": null,
+      "fga": null,
+      "tpm": null,
+      "tpa": null,
+      "ftm": null,
+      "fta": null,
+      "twoFgm": null,
+      "twoFga": null,
+      "fgPct": null,
+      "tpPct": null,
+      "ftPct": null,
+      "twoFgPct": null,
+      "pps": null,
+      "afgPct": null,
+      "sourceUrl": "https://www.maxpreps.com/fl/basketball/game/city-of-life-christian-academy-kissimmee-vs-osceola-kissimmee/12-11-2026/?c=9acc6fe4-1a62-477a-bc2c-93ef554bdae6",
+      "verificationNote": "Game result from current team and opponent schedules. Individual counts are differences between the prior seven-game aggregate and the current eight-game coach-entered season totals; minutes, offensive/defensive rebounds, turnovers and fouls reconstructed from rounded season averages. Assumes no retrospective corrections. Detailed game box score and shooting counts not yet independently verified.",
+      "per32": {
+        "pts": 16,
+        "ast": 0,
+        "reb": 11,
+        "stl": 2,
+        "blk": 6,
+        "to": 2,
+        "pf": 4
+      },
+      "miscTotals": {
+        "astTo": 0,
+        "stlTo": 1,
+        "stlPf": 0.5,
+        "blkPf": 1.5
+      }
+    },
     {
       "date": "2026-12-10",
       "opponent": "Life Christian Academy",
@@ -433,9 +492,10 @@
     "Scoring season high: 34 points; rebounding season high: 18.",
     "Double-double on Dec. 3 at Rockledge: 19 points, 10 rebounds (6 offensive), 4 steals and 2 blocks in 32 minutes (62–54 W).",
     "Dec. 8 at Legacy Charter: 22 points, 9 rebounds and 3 blocks in 30 minutes; 9/12 FG, 1/1 3PT and 3/3 FT (80–60 W).",
-    "No. 1 in scoring (26.8 PPG) in Florida 1A District 7, MaxPreps checked Dec. 9.",
     "Dec. 10 at Life Christian Academy: 27 points, 9 rebounds (6 offensive), 2 assists, 2 steals and 1 block in 28 minutes; 11/20 FG, 1/5 3PT and 4/4 FT (81–53 W).",
-    "Four double-doubles in seven games; 188 points and 77 rebounds. Team undefeated at 7–0."
+    "Dec. 11 at Osceola: 16 points, 11 rebounds, 6 blocks and 2 steals, derived from season total differences (66–57 W); detailed box score pending verification.",
+    "Five double-doubles in eight games based on the current game log; 204 points, 88 rebounds and 22 blocks. Team undefeated at 8–0.",
+    "District scoring leaderboard snapshot through seven games: No. 1 at 26.9 PPG; eight-game ranking not yet verified."
   ],
   "rankings": {
     "asOf": "2026-11-24",
@@ -458,7 +518,7 @@
         "scope": "Florida Division 1A"
       }
     ],
-    "disclaimer": "High school statistics rankings, not NCAA recruiting rankings. District scoring rank reverified Dec. 9; other entries remain historical Nov. 24 snapshots."
+    "disclaimer": "High school statistics rankings, not NCAA recruiting rankings. District leaderboard accessed Dec. 12 still shows seven games; eight-game rank not yet verified. Other entries remain historical Nov. 24 snapshots."
   },
   "sources": [
     {
@@ -524,44 +584,60 @@
     {
       "label": "Dec. 10 individual game report",
       "url": "https://www.maxpreps.com/m/news/mmarTuShekOERr6sGxlHLw/lenuel-narvaez-game-report-%40-life-christian-academy.htm"
+    },
+    {
+      "label": "Dec. 11 schedule and final result",
+      "url": "https://www.maxpreps.com/fl/kissimmee/city-of-life-christian-academy-warriors/basketball/schedule/"
+    },
+    {
+      "label": "Dec. 11 game page (detailed box score pending verification)",
+      "url": "https://www.maxpreps.com/fl/basketball/game/city-of-life-christian-academy-kissimmee-vs-osceola-kissimmee/12-11-2026/?c=9acc6fe4-1a62-477a-bc2c-93ef554bdae6"
+    },
+    {
+      "label": "Eight-game season averages — coach-entered",
+      "url": "https://www.maxpreps.com/fl/kissimmee/city-of-life-christian-academy-warriors/athletes/lenuel-narvaez/basketball/stats/?careerid=g44rrjd5ntvcc"
+    },
+    {
+      "label": "Eight-game team leaders and cumulative totals",
+      "url": "https://www.maxpreps.com/fl/kissimmee/city-of-life-christian-academy-warriors/basketball/stats/"
     }
   ],
   "verification": {
     "shooting": {
-      "asOf": "2026-12-11",
-      "basis": "Prior six-game aggregate plus Dec. 10 MaxPreps box score. Percentages and effective FG calculated from counts; whole-percent season display not independently reverified."
+      "asOf": "2026-12-12",
+      "basis": "Detailed made/attempted counts unchanged through Dec. 10 (7 games). MaxPreps team stats display 64% FG and 76% FT for the eight-game season; exact shooting counts for Dec. 11 not available."
     },
     "otherStats": {
-      "gamesIncluded": 7,
-      "basis": "Prior aggregate plus Dec. 10 box score; averages match coach-entered athlete stats updated Dec. 10 at 7:50 pm PT. Dec. 10 PF zero inferred from team total. Historical incomplete rows preserved."
+      "gamesIncluded": 8,
+      "basis": "Game result from current team and opponent schedules. Individual counts are differences between the prior seven-game aggregate and the current eight-game coach-entered season totals; minutes, offensive/defensive rebounds, turnovers and fouls reconstructed from rounded season averages. Assumes no retrospective corrections. Detailed game box score and shooting counts not yet independently verified. Season averages read directly from athlete profile updated Dec. 11 at 5:07 PM PT. Points, rebounds, assists, steals and blocks independently match team cumulative totals."
     },
-    "sourceLinks": "Dec. 10 box score and individual game report added; historical rankings and team leader snapshot unchanged.",
+    "sourceLinks": "Current athlete profile, team statistics and schedule added; eight-game district ranking and shooting details pending.",
     "scoreNote": "Earlier automated MaxPreps recaps contained conflicting 54–49 result. Current final game page and individual box score both show City of Life 62–54 Rockledge and 5–0 record; used current box score.",
-    "latestGameScore": "Dec. 10 final game page and schedule confirm 81–53 away district win, 7–0 overall, 3–0 district."
+    "latestGameScore": "Dec. 11 team and opponent schedules confirm 66–57 away non-district win, 8–0 overall, 3–0 district."
   },
   "per32": {
-    "pts": 29.5,
-    "ast": 2.4,
-    "reb": 12.1,
-    "stl": 3.1,
-    "blk": 2.5,
-    "to": 2.5,
-    "pf": 1.7
+    "pts": 27.7,
+    "ast": 2,
+    "reb": 11.9,
+    "stl": 3,
+    "blk": 3,
+    "to": 2.4,
+    "pf": 2
   },
   "miscTotals": {
-    "astTo": 0.94,
-    "stlTo": 1.25,
-    "stlPf": 1.82,
-    "blkPf": 1.45
+    "astTo": 0.83,
+    "stlTo": 1.22,
+    "stlPf": 1.47,
+    "blkPf": 1.47
   },
   "teamLeaders": {
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-12",
     "ppg": 1,
     "rpg": 1,
-    "spg": 1,
+    "spg": 2,
     "bpg": 1,
     "fgPct": 1,
-    "apg": 2,
-    "ftPct": 2
+    "apg": 3,
+    "ftPct": 3
   }
 }
