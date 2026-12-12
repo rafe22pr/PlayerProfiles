@@ -729,12 +729,16 @@ document.querySelectorAll('.reveal').forEach(n => io.observe(n));
 
   function render(d) {
     const a = d.averages, s = d.shooting, n = d.statGames.included, r = d.teamRecord, f1 = v => num(v) ? v.toFixed(1) : DASH;
+    const ns = num(d.statGames.shooting) ? d.statGames.shooting : n;
+    const currentShoot = s.currentSeasonDisplayed && s.currentSeasonDisplayed.games === n ? s.currentSeasonDisplayed : {};
+    const fgDisplay = ns < n ? (num(currentShoot.fgPct) ? currentShoot.fgPct + '%' : DASH) : pct(s.fgm, s.fga);
+    const fgLabel = ns < n ? 'FG (coach-reported)' : `FG (${s.fgm}/${s.fga})`;
     $('#srNote').textContent = `${d.team.split(',')[0]} • ${d.season.replace('-', '–')} • Team record ${r.wins}–${r.losses} • Individual statistics published for ${n} of ${r.gamesPlayed} games (${d.statsEnteredBy || 'coach'}-entered MaxPreps stats). Averages cover those ${n} games.`;
     const k = $('#kSr'); k.textContent = '';
-    [[f1(a.ppg), 'PPG'], [f1(a.rpg), 'RPG'], [f1(a.spg), 'SPG'], [f1(a.bpg), 'BPG'], [f1(a.apg), 'APG'], [pct(s.fgm, s.fga), `FG (${s.fgm}/${s.fga})`]].forEach(([v, l]) => { const li = mk('li'); li.appendChild(mk('b', '', v)); li.appendChild(document.createTextNode(l)); k.appendChild(li); });
+    [[f1(a.ppg), 'PPG'], [f1(a.rpg), 'RPG'], [f1(a.spg), 'SPG'], [f1(a.bpg), 'BPG'], [f1(a.apg), 'APG'], [fgDisplay, fgLabel]].forEach(([v, l]) => { const li = mk('li'); li.appendChild(mk('b', '', v)); li.appendChild(document.createTextNode(l)); k.appendChild(li); });
     const lh = $('#srLogH'); lh.textContent = d.season.replace('-', '–') + ' game log'; lh.hidden = false;
     $('#tSr').textContent = ''; $('#tSr').appendChild(logTable(d.games));
-    $('#srShoot').textContent = `Shooting totals through ${games(n)} with published stats: FG ${s.fgm}/${s.fga} (${pct(s.fgm, s.fga)}), 3PT ${s.tpm}/${s.tpa} (${pct(s.tpm, s.tpa)}), FT ${s.ftm}/${s.fta} (${pct(s.ftm, s.fta)}).`;
+    $('#srShoot').textContent = `Verified shooting totals through ${games(ns)}: FG ${s.fgm}/${s.fga} (${pct(s.fgm, s.fga)}), 3PT ${s.tpm}/${s.tpa} (${pct(s.tpm, s.tpa)}), FT ${s.ftm}/${s.fta} (${pct(s.ftm, s.fta)}).` + (ns < n ? ` Detailed shooting totals for the latest game(s) are pending verification.${num(currentShoot.ftPct) ? ' Coach-reported season FT: ' + currentShoot.ftPct + '%.' : ''}` : '');
     $('#srLogNote').textContent = d.gameLogNote || '';
     const hl = $('#srHl'), rk = $('#srRk'); hl.textContent = ''; rk.textContent = '';
     (d.highlights || []).forEach(x => hl.appendChild(mk('li', '', x)));
@@ -753,8 +757,8 @@ document.querySelectorAll('.reveal').forEach(n => io.observe(n));
     const add = (name, text) => { const row = document.querySelector('[data-skill="' + name + '"]'); if (!row) return; const p = row.querySelector('.ev'); p.textContent = (p.textContent ? p.textContent + ' ' : '') + text; row.hidden = false; };
     add('Rim Protection', `Averages ${f1(a.bpg)} BPG in his senior season (${games(n)} with published stats).`);
     add('Rebounding', `${f1(a.rpg)} RPG in his senior season.`);
-    add('Post Scoring', `${pct(s.fgm, s.fga)} FG and ${f1(a.ppg)} PPG in his senior season.`);
-    add('Shooting Range', `Small sample: ${s.tpm} of ${s.tpa} from three this season.`);
+    add('Post Scoring', `${fgDisplay} FG${ns < n ? ' (coach-reported)' : ''} and ${f1(a.ppg)} PPG in his senior season.`);
+    add('Shooting Range', `Small sample: ${s.tpm} of ${s.tpa} from three through ${games(ns)} with verified shooting totals.`);
   }
 
   fetch(SRC, { cache: 'no-cache' })
