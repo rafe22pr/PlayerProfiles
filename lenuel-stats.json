@@ -2,7 +2,7 @@
   "player": "Lenuel Narváez",
   "team": "City of Life Christian Academy Warriors, Varsity Boys Basketball",
   "season": "2026-27",
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-16",
   "statsEnteredBy": "coach",
   "teamRecord": {
     "wins": 8,
@@ -20,7 +20,7 @@
   "statGames": {
     "included": 8,
     "teamGames": 8,
-    "shooting": 7,
+    "shooting": 8,
     "rebounds": 8,
     "assists": 8,
     "steals": 8,
@@ -64,20 +64,20 @@
     "doubleDoubles": 5
   },
   "shooting": {
-    "fgm": 78,
-    "fga": 121,
-    "fgPct": 64.5,
+    "fgm": 85,
+    "fga": 133,
+    "fgPct": 63.9,
     "tpm": 6,
-    "tpa": 13,
-    "tpPct": 46.2,
-    "ftm": 26,
-    "fta": 31,
-    "ftPct": 83.9,
-    "twoFgm": 72,
-    "twoFga": 108,
-    "twoFgPct": 66.7,
-    "pps": 1.6,
-    "afgPct": 67,
+    "tpa": 15,
+    "tpPct": 40,
+    "ftm": 28,
+    "fta": 37,
+    "ftPct": 75.7,
+    "twoFgm": 79,
+    "twoFga": 118,
+    "twoFgPct": 66.9,
+    "pps": 1.5,
+    "afgPct": 66,
     "currentSeasonDisplayed": {
       "games": 8,
       "fgPct": 64,
@@ -86,7 +86,7 @@
       "asOf": "2026-12-12"
     }
   },
-  "gameLogNote": "Season averages cover eight coach-entered games; detailed shooting totals cover seven. Dec. 11 individual game counts are derived from season aggregate differences, pending direct box score verification; they assume no retroactive corrections. Earlier incomplete rows are preserved. Missing values are not zero.",
+  "gameLogNote": "Season averages cover eight coach-entered games. Shooting totals are calculated from all eight game lines. The Dec. 11 shooting and player totals were checked against the direct box score; individual assists are blank. Earlier incomplete rows are preserved. Missing values are not zero.",
   "games": [
     {
       "date": "2026-12-11",
@@ -103,30 +103,30 @@
       "reb": 11,
       "oreb": 2,
       "dreb": 9,
-      "ast": 0,
+      "ast": null,
       "stl": 2,
       "blk": 6,
       "to": 2,
       "pf": 4,
-      "fgm": null,
-      "fga": null,
-      "tpm": null,
-      "tpa": null,
-      "ftm": null,
-      "fta": null,
-      "twoFgm": null,
-      "twoFga": null,
-      "fgPct": null,
-      "tpPct": null,
-      "ftPct": null,
-      "twoFgPct": null,
-      "pps": null,
-      "afgPct": null,
-      "sourceUrl": "https://www.maxpreps.com/fl/basketball/game/city-of-life-christian-academy-kissimmee-vs-osceola-kissimmee/12-11-2026/?c=9acc6fe4-1a62-477a-bc2c-93ef554bdae6",
-      "verificationNote": "Game result from current team and opponent schedules. Individual counts are differences between the prior seven-game aggregate and the current eight-game coach-entered season totals; minutes, offensive/defensive rebounds, turnovers and fouls reconstructed from rounded season averages. Assumes no retrospective corrections. Detailed game box score and shooting counts not yet independently verified.",
+      "fgm": 7,
+      "fga": 12,
+      "tpm": 0,
+      "tpa": 2,
+      "ftm": 2,
+      "fta": 6,
+      "twoFgm": 7,
+      "twoFga": 10,
+      "fgPct": 58.3,
+      "tpPct": 0,
+      "ftPct": 33.3,
+      "twoFgPct": 70,
+      "pps": 1.3,
+      "afgPct": 58,
+      "sourceUrl": "https://www.maxpreps.com/fl/basketball/game/city-of-life-christian-academy-kissimmee-vs-osceola-kissimmee/12-11-2026/?c=9acc6fe4-1a62-477a-bc2c-93ef554bdae6&tab=Stats",
+      "verificationNote": "Direct MaxPreps box score verified on 2026-12-16. Assists are blank in the individual row and are not treated as zero.",
       "per32": {
         "pts": 16,
-        "ast": 0,
+        "ast": null,
         "reb": 11,
         "stl": 2,
         "blk": 6,
@@ -134,10 +134,16 @@
         "pf": 4
       },
       "miscTotals": {
-        "astTo": 0,
+        "astTo": null,
         "stlTo": 1,
         "stlPf": 0.5,
         "blkPf": 1.5
+      },
+      "maxPrepsDisplayedPercentages": {
+        "fgPct": 58,
+        "tpPct": 0,
+        "ftPct": 33,
+        "twoFgPct": 70
       }
     },
     {
@@ -590,8 +596,8 @@
       "url": "https://www.maxpreps.com/fl/kissimmee/city-of-life-christian-academy-warriors/basketball/schedule/"
     },
     {
-      "label": "Dec. 11 game page (detailed box score pending verification)",
-      "url": "https://www.maxpreps.com/fl/basketball/game/city-of-life-christian-academy-kissimmee-vs-osceola-kissimmee/12-11-2026/?c=9acc6fe4-1a62-477a-bc2c-93ef554bdae6"
+      "label": "Dec. 11 box score — individual statistics",
+      "url": "https://www.maxpreps.com/fl/basketball/game/city-of-life-christian-academy-kissimmee-vs-osceola-kissimmee/12-11-2026/?c=9acc6fe4-1a62-477a-bc2c-93ef554bdae6&tab=Stats"
     },
     {
       "label": "Eight-game season averages — coach-entered",
