@@ -2,34 +2,34 @@
   "player": "Lenuel Narváez",
   "team": "City of Life Christian Academy Warriors, Varsity Boys Basketball",
   "season": "2026-27",
-  "lastVerified": "2026-12-17",
+  "lastVerified": "2026-12-18",
   "statsEnteredBy": "coach",
   "teamRecord": {
-    "wins": 8,
+    "wins": 9,
     "losses": 0,
-    "gamesPlayed": 8,
+    "gamesPlayed": 9,
     "winPct": 100,
-    "streak": 8,
+    "streak": 9,
     "districtWins": 3,
     "districtLosses": 0,
-    "homeWins": 2,
+    "homeWins": 3,
     "awayWins": 6,
-    "pointsFor": 618,
-    "pointsAgainst": 497
+    "pointsFor": 682,
+    "pointsAgainst": 546
   },
   "statGames": {
-    "included": 8,
-    "teamGames": 8,
+    "included": 9,
+    "teamGames": 9,
     "shooting": 8,
-    "rebounds": 8,
+    "rebounds": 9,
     "assists": 8,
     "steals": 8,
     "blocks": 8
   },
   "averages": {
-    "ppg": 25.5,
+    "ppg": 24.4,
     "mpg": 29.5,
-    "rpg": 11,
+    "rpg": 11.2,
     "spg": 2.8,
     "bpg": 2.8,
     "apg": 1.9,
@@ -39,9 +39,9 @@
     "pfpg": 1.9
   },
   "averageGames": {
-    "ppg": 8,
+    "ppg": 9,
     "mpg": 8,
-    "rpg": 8,
+    "rpg": 9,
     "spg": 8,
     "bpg": 8,
     "apg": 8,
@@ -52,8 +52,8 @@
   },
   "totals": {
     "min": 236,
-    "pts": 204,
-    "reb": 88,
+    "pts": 220,
+    "reb": 101,
     "oreb": 35,
     "dreb": 53,
     "ast": 15,
@@ -61,7 +61,7 @@
     "blk": 22,
     "to": 18,
     "pf": 15,
-    "doubleDoubles": 5
+    "doubleDoubles": 6
   },
   "shooting": {
     "fgm": 85,
@@ -86,8 +86,45 @@
       "asOf": "2026-12-12"
     }
   },
-  "gameLogNote": "Season averages cover eight coach-entered games. Shooting totals are calculated from all eight game lines. The Nov. 16, Nov. 30 and Dec. 11 entries were checked against the direct box scores. Blank cells are not counted as zero.",
+  "gameLogNote": "Points and total rebounds cover nine games; shooting and other season figures still cover eight games. The Dec. 17 recap confirms points and rebounds only; blank fields are not zero.",
   "games": [
+    {
+      "date": "2026-12-17",
+      "opponent": "Tohopekaliga",
+      "homeAway": "home",
+      "status": "final",
+      "result": "W",
+      "teamScore": 64,
+      "oppScore": 49,
+      "statsStatus": "partial",
+      "doubleDouble": true,
+      "pts": 16,
+      "reb": 13,
+      "min": null,
+      "oreb": null,
+      "dreb": null,
+      "ast": null,
+      "stl": null,
+      "blk": null,
+      "to": null,
+      "pf": null,
+      "fgm": null,
+      "fga": null,
+      "tpm": null,
+      "tpa": null,
+      "ftm": null,
+      "fta": null,
+      "twoFgm": null,
+      "twoFga": null,
+      "fgPct": null,
+      "tpPct": null,
+      "ftPct": null,
+      "twoFgPct": null,
+      "pps": null,
+      "afgPct": null,
+      "sourceUrl": "https://www.maxpreps.com/news/CzY-pFX2WkOKnK0jgrN0cg/basketball-recap-make-it-nine-in-a-row-for-city-of-life-christian-academy--how-to-watch.htm",
+      "verificationNote": "MaxPreps game recap confirms 16 points and 13 rebounds. The remaining individual statistics have not been verified; blank fields are not zero."
+    },
     {
       "date": "2026-12-11",
       "opponent": "Osceola",
@@ -503,6 +540,7 @@
     }
   ],
   "highlights": [
+    "Dec. 17 vs. Tohopekaliga: 16 points and 13 rebounds (64–49 W), his sixth double-double.",
     "Player of the Game, Nov. 20 at Southland Christian (MaxPreps)",
     "Double-double on Nov. 20: 34 points and 18 rebounds (8 offensive)",
     "28 points, 7 rebounds and 3 blocks in the Nov. 16 season opener (74–64)",
@@ -513,7 +551,7 @@
     "Dec. 8 at Legacy Charter: 22 points, 9 rebounds and 3 blocks in 30 minutes; 9/12 FG, 1/1 3PT and 3/3 FT (80–60 W).",
     "Dec. 10 at Life Christian Academy: 27 points, 9 rebounds (6 offensive), 2 assists, 2 steals and 1 block in 28 minutes; 11/20 FG, 1/5 3PT and 4/4 FT (81–53 W).",
     "Dec. 11 at Osceola: 16 points, 11 rebounds, 6 blocks and 2 steals; 7/12 FG, 0/2 3PT and 2/6 FT (66–57 W).",
-    "Five double-doubles in eight games based on the current game log; 204 points, 88 rebounds and 22 blocks. Team undefeated at 8–0.",
+    "Six double-doubles and 220 points in nine games; City of Life is 9–0.",
     "District scoring leaderboard snapshot through seven games: No. 1 at 26.9 PPG; eight-game ranking not yet verified."
   ],
   "rankings": {
@@ -627,6 +665,14 @@
     {
       "label": "2026-11-30 vs. Harmony — individual box score",
       "url": "https://www.maxpreps.com/fl/basketball/game/city-of-life-christian-academy-kissimmee-vs-harmony/11-30-2026/?c=6429efdc-0a3b-477a-9e6a-34c80f51d93d&tab=Stats"
+    },
+    {
+      "label": "Dec. 17 Tohopekaliga — individual game recap",
+      "url": "https://www.maxpreps.com/news/CzY-pFX2WkOKnK0jgrN0cg/basketball-recap-make-it-nine-in-a-row-for-city-of-life-christian-academy--how-to-watch.htm"
+    },
+    {
+      "label": "Dec. 17 Tohopekaliga — game and box score",
+      "url": "https://www.maxpreps.com/fl/basketball/game/city-of-life-christian-academy-kissimmee-vs-tohopekaliga-kissimmee/12-17-2026/?c=acc84dfc-0e73-46c7-b644-237ac9566aff&tab=Stats"
     }
   ],
   "verification": {
@@ -636,11 +682,11 @@
     },
     "otherStats": {
       "gamesIncluded": 8,
-      "basis": "Season averages and cumulative totals are from the athlete profile and team statistics. The Nov. 16, Nov. 30 and Dec. 11 game lines were checked against the direct MaxPreps box scores; blank individual cells are not treated as zero."
+      "basis": "Season averages and cumulative totals are from the athlete profile and team statistics. The Nov. 16, Nov. 30 and Dec. 11 game lines were checked against the direct MaxPreps box scores; blank individual cells are not treated as zero. Dec. 17 points and rebounds are confirmed in the game recap; other season figures retain their eight-game coverage."
     },
     "sourceLinks": "Athlete profile, team statistics, schedule, and individual game sources are listed above. Eight-game district scoring ranking is not verified.",
     "scoreNote": "Earlier automated MaxPreps recaps contained conflicting 54–49 result. Current final game page and individual box score both show City of Life 62–54 Rockledge and 5–0 record; used current box score.",
-    "latestGameScore": "Dec. 11 team and opponent schedules confirm 66–57 away non-district win, 8–0 overall, 3–0 district."
+    "latestGameScore": "Dec. 17: MaxPreps confirms a 64–49 home non-district win, 9–0 overall, 3–0 district."
   },
   "per32": {
     "pts": 27.7,
