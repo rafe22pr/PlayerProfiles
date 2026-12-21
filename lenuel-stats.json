@@ -2,82 +2,82 @@
   "player": "Lenuel Narváez",
   "team": "City of Life Christian Academy Warriors, Varsity Boys Basketball",
   "season": "2026-27",
-  "lastVerified": "2026-12-20",
+  "lastVerified": "2026-12-21",
   "statsEnteredBy": "coach",
   "teamRecord": {
-    "wins": 9,
+    "wins": 10,
     "losses": 1,
-    "gamesPlayed": 10,
-    "winPct": 90,
-    "streak": -1,
+    "gamesPlayed": 11,
+    "winPct": 90.9,
+    "streak": 1,
     "districtWins": 3,
     "districtLosses": 0,
     "homeWins": 3,
     "awayWins": 6,
-    "pointsFor": 726,
-    "pointsAgainst": 608
+    "pointsFor": 804,
+    "pointsAgainst": 650
   },
   "statGames": {
-    "included": 10,
-    "teamGames": 10,
-    "shooting": 9,
-    "rebounds": 10,
+    "included": 11,
+    "teamGames": 11,
+    "shooting": 10,
+    "rebounds": 11,
     "assists": 9,
     "steals": 9,
-    "blocks": 10
+    "blocks": 11
   },
   "averages": {
-    "ppg": 24,
-    "mpg": 29.4,
-    "rpg": 10.6,
+    "ppg": 24.5,
+    "mpg": 28.6,
+    "rpg": 9.7,
     "spg": 2.9,
-    "bpg": 2.9,
+    "bpg": 3,
     "apg": 2,
     "drpg": 6.9,
-    "orpg": 4.3,
+    "orpg": 4,
     "tpg": 2.7,
-    "pfpg": 1.9
+    "pfpg": 1.8
   },
   "averageGames": {
-    "ppg": 10,
-    "mpg": 9,
-    "rpg": 10,
+    "ppg": 11,
+    "mpg": 10,
+    "rpg": 11,
     "spg": 9,
-    "bpg": 10,
+    "bpg": 11,
     "apg": 9,
     "drpg": 9,
-    "orpg": 9,
+    "orpg": 10,
     "tpg": 9,
-    "pfpg": 8
+    "pfpg": 9
   },
   "totals": {
-    "min": 265,
-    "pts": 240,
-    "reb": 106,
-    "oreb": 39,
+    "min": 286,
+    "pts": 270,
+    "reb": 107,
+    "oreb": 40,
     "dreb": 62,
     "ast": 18,
     "stl": 26,
-    "blk": 29,
+    "blk": 33,
     "to": 24,
-    "pf": 15,
+    "pf": 16,
     "doubleDoubles": 6
   },
   "shooting": {
-    "fgm": 91,
-    "fga": 145,
-    "fgPct": 62.8,
+    "fgm": 104,
+    "fga": 160,
+    "fgPct": 65,
     "tpm": 6,
-    "tpa": 16,
-    "tpPct": 37.5,
-    "ftm": 32,
-    "fta": 43,
-    "ftPct": 74.4,
-    "twoFgm": 85,
-    "twoFga": 129,
-    "twoFgPct": 65.9,
-    "pps": 1.5,
-    "afgPct": 65,
+    "tpa": 17,
+    "tpPct": 35.3,
+    "ftm": 36,
+    "fta": 47,
+    "ftPct": 76.6,
+    "twoFgm": 98,
+    "twoFga": 143,
+    "twoFgPct": 68.5,
+    "pps": 1.6,
+    "afgPct": 66.9,
     "currentSeasonDisplayed": {
       "games": 8,
       "fgPct": 64,
@@ -86,8 +86,66 @@
       "asOf": "2026-12-12"
     }
   },
-  "gameLogNote": "Individual stats and the team record shown here run through Dec. 18. Points, rebounds and blocks cover 10 games; shooting, minutes, assists, steals, turnovers and rebound splits retain nine-game coverage, and fouls retain eight-game coverage. Per-32 figures retain their prior minutes sample. Unverified box-score fields are blank, not zero. Dec. 19 vs. Nazareth is not included while individual stats are pending.",
+  "gameLogNote": "Team record through Dec. 19. Points, total rebounds and blocks cover 11 games; minutes, offensive rebounds and shooting cover 10; other averages cover nine. Per-32 points, rebounds and blocks use the 10 games with verified minutes; the other per-32 rates retain their prior sample. Blank fields are not zero. Wekiva's remaining individual figures are pending.",
   "games": [
+    {
+      "date": "2026-12-19",
+      "opponent": "Nazareth (NY)",
+      "homeAway": "neutral",
+      "status": "final",
+      "result": "W",
+      "teamScore": 78,
+      "oppScore": 42,
+      "statsStatus": "partial",
+      "doubleDouble": null,
+      "pts": 30,
+      "reb": 1,
+      "min": 21,
+      "oreb": 1,
+      "dreb": null,
+      "ast": null,
+      "stl": null,
+      "blk": 4,
+      "to": null,
+      "pf": 1,
+      "fgm": 13,
+      "fga": 15,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 4,
+      "fta": 4,
+      "twoFgm": 13,
+      "twoFga": 14,
+      "fgPct": 86.7,
+      "tpPct": 0,
+      "ftPct": 100,
+      "twoFgPct": 92.9,
+      "pps": 2,
+      "afgPct": 86.7,
+      "sourceUrl": "https://www.maxpreps.com/inter-state/basketball/game/city-of-life-christian-academy-kissimmee-fl-vs-nazareth-brooklyn-ny/12-19-2026/?c=44e067ab-13f7-4de5-b812-6e1802ace612&tab=Stats",
+      "verificationNote": "Direct MaxPreps box score verified on 2026-12-20. Defensive rebounds, assists, steals and turnovers are blank and are not treated as zero.",
+      "maxPrepsDisplayedPercentages": {
+        "fgPct": 87,
+        "tpPct": 0,
+        "ftPct": 100,
+        "twoFgPct": 93
+      },
+      "miscTotals": {
+        "astTo": null,
+        "stlTo": null,
+        "stlPf": null,
+        "blkPf": 4
+      },
+      "per32": {
+        "pts": 45.7,
+        "ast": null,
+        "reb": 1.5,
+        "stl": null,
+        "blk": 6.1,
+        "to": null,
+        "pf": 1.5
+      }
+    },
     {
       "date": "2026-12-18",
       "opponent": "Wekiva",
@@ -598,6 +656,7 @@
     }
   ],
   "highlights": [
+    "Dec. 19 vs. Nazareth (NY): 30 points, 4 blocks and 1 offensive rebound in 21 minutes; 13/15 FG and 4/4 FT (78–42 W).",
     "Dec. 18 vs. Wekiva: 20 points, 5 rebounds and 5 blocks (44–62 L; partial stats).",
     "Dec. 17 vs. Tohopekaliga: 16 points, 13 rebounds, 3 assists, 4 steals and 2 blocks; 6/12 FG (64–49 W), his sixth double-double.",
     "Player of the Game, Nov. 20 at Southland Christian (MaxPreps)",
@@ -610,7 +669,7 @@
     "Dec. 8 at Legacy Charter: 22 points, 9 rebounds and 3 blocks in 30 minutes; 9/12 FG, 1/1 3PT and 3/3 FT (80–60 W).",
     "Dec. 10 at Life Christian Academy: 27 points, 9 rebounds (6 offensive), 2 assists, 2 steals and 1 block in 28 minutes; 11/20 FG, 1/5 3PT and 4/4 FT (81–53 W).",
     "Dec. 11 at Osceola: 16 points, 11 rebounds, 6 blocks and 2 steals; 7/12 FG, 0/2 3PT and 2/6 FT (66–57 W).",
-    "Six confirmed double-doubles and 240 points in ten games through Dec. 18.",
+    "Six confirmed double-doubles and 270 points in 11 games through Dec. 19.",
     "District scoring leaderboard snapshot through seven games: No. 1 at 26.9 PPG; eight-game ranking not yet verified."
   ],
   "rankings": {
@@ -736,27 +795,31 @@
     {
       "label": "Dec. 18 Wekiva — verified partial stats and final score",
       "url": "https://www.maxpreps.com/news/43gqgdH-C0WQEBvRe3CtDQ/basketball-recap-city-of-life-christian-academys-undefeated-season-over-after-10-games.htm"
+    },
+    {
+      "label": "Dec. 19 Nazareth — individual MaxPreps box score",
+      "url": "https://www.maxpreps.com/inter-state/basketball/game/city-of-life-christian-academy-kissimmee-fl-vs-nazareth-brooklyn-ny/12-19-2026/?c=44e067ab-13f7-4de5-b812-6e1802ace612&tab=Stats"
     }
   ],
   "verification": {
     "shooting": {
-      "asOf": "2026-12-19",
-      "basis": "Totals are calculated from nine individual game lines through Dec. 17."
+      "asOf": "2026-12-20",
+      "basis": "Totals are calculated from 10 individual game lines through Dec. 19, excluding Wekiva, for which shooting is unverified."
     },
     "otherStats": {
-      "gamesIncluded": 10,
-      "basis": "Dec. 18 adds only the points, rebounds and blocks verified in the MaxPreps recap. Other categories and per-32 figures retain the previous sample; see game log and averageGames."
+      "gamesIncluded": 11,
+      "basis": "Dec. 19 adds the verified MaxPreps individual figures only. See averageGames and the game log for category-specific coverage."
     },
     "sourceLinks": "Athlete profile, team statistics, schedule, and individual game sources are listed above. Eight-game district scoring ranking is not verified.",
     "scoreNote": "Earlier automated MaxPreps recaps contained conflicting 54–49 result. Current final game page and individual box score both show City of Life 62–54 Rockledge and 5–0 record; used current box score.",
-    "latestGameScore": "Dec. 18: MaxPreps confirms a 44–62 neutral-site tournament loss, 9–1 overall through that game."
+    "latestGameScore": "Dec. 19: MaxPreps confirms a 78–42 neutral-site tournament win, 10–1 overall through that game."
   },
   "per32": {
-    "pts": 26.6,
+    "pts": 28,
     "ast": 2.2,
-    "reb": 12.2,
+    "reb": 11.4,
     "stl": 3.1,
-    "blk": 2.9,
+    "blk": 3.1,
     "to": 2.9,
     "pf": 2
   },
