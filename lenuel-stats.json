@@ -2,82 +2,82 @@
   "player": "Lenuel Narváez",
   "team": "City of Life Christian Academy Warriors, Varsity Boys Basketball",
   "season": "2026-27",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "statsEnteredBy": "coach",
   "teamRecord": {
     "wins": 10,
-    "losses": 2,
-    "gamesPlayed": 12,
-    "winPct": 83.3,
-    "streak": -1,
+    "losses": 3,
+    "gamesPlayed": 13,
+    "winPct": 76.9,
+    "streak": -2,
     "districtWins": 3,
     "districtLosses": 0,
     "homeWins": 3,
     "awayWins": 6,
-    "pointsFor": 872,
-    "pointsAgainst": 725
+    "pointsFor": 948,
+    "pointsAgainst": 812
   },
   "statGames": {
-    "included": 12,
-    "teamGames": 12,
-    "shooting": 12,
-    "rebounds": 12,
-    "assists": 11,
+    "included": 13,
+    "teamGames": 13,
+    "shooting": 13,
+    "rebounds": 13,
+    "assists": 12,
     "steals": 10,
-    "blocks": 12
+    "blocks": 13
   },
   "averages": {
-    "ppg": 23.6,
-    "mpg": 28.7,
-    "rpg": 9.7,
+    "ppg": 23.8,
+    "mpg": 28.9,
+    "rpg": 9.8,
     "spg": 2.9,
-    "bpg": 2.9,
-    "apg": 1.9,
-    "drpg": 6.8,
-    "orpg": 3.7,
+    "bpg": 2.8,
+    "apg": 2.1,
+    "drpg": 7,
+    "orpg": 3.6,
     "tpg": 2.7,
     "pfpg": 1.8
   },
   "averageGames": {
-    "ppg": 12,
-    "mpg": 12,
-    "rpg": 12,
+    "ppg": 13,
+    "mpg": 13,
+    "rpg": 13,
     "spg": 10,
-    "bpg": 12,
-    "apg": 11,
-    "drpg": 11,
-    "orpg": 11,
+    "bpg": 13,
+    "apg": 12,
+    "drpg": 12,
+    "orpg": 12,
     "tpg": 11,
-    "pfpg": 10
+    "pfpg": 11
   },
   "totals": {
-    "min": 344,
-    "pts": 283,
-    "reb": 116,
-    "oreb": 41,
-    "dreb": 75,
-    "ast": 21,
+    "min": 376,
+    "pts": 310,
+    "reb": 127,
+    "oreb": 43,
+    "dreb": 84,
+    "ast": 25,
     "stl": 29,
-    "blk": 35,
+    "blk": 37,
     "to": 30,
-    "pf": 18,
-    "doubleDoubles": 6
+    "pf": 20,
+    "doubleDoubles": 7
   },
   "shooting": {
-    "fgm": 115,
-    "fga": 190,
-    "fgPct": 60.5,
-    "tpm": 8,
-    "tpa": 21,
-    "tpPct": 38.1,
-    "ftm": 45,
-    "fta": 58,
-    "ftPct": 77.6,
-    "twoFgm": 107,
-    "twoFga": 169,
-    "twoFgPct": 63.3,
+    "fgm": 127,
+    "fga": 206,
+    "fgPct": 61.7,
+    "tpm": 9,
+    "tpa": 24,
+    "tpPct": 37.5,
+    "ftm": 47,
+    "fta": 61,
+    "ftPct": 77,
+    "twoFgm": 118,
+    "twoFga": 182,
+    "twoFgPct": 64.8,
     "pps": 1.5,
-    "afgPct": 62.6,
+    "afgPct": 63.8,
     "currentSeasonDisplayed": {
       "games": 8,
       "fgPct": 64,
@@ -86,8 +86,66 @@
       "asOf": "2026-12-12"
     }
   },
-  "gameLogNote": "Team record through Dec. 21 (10–2); Dec. 22 vs. Dade Christian has a final score but individual statistics are pending. Points, minutes, total rebounds, blocks and shooting cover 12 games. Other averages use the category-specific coverage in averageGames, including prior verified coach-entered aggregate samples. Per-32 rates use only individual rows with verified minutes and the corresponding stat; historical aggregate totals for turnovers and fouls include verified coach totals beyond individually displayed rows. Blank fields are not zero.",
+  "gameLogNote": "Team record through Dec. 22 (10–3). Points, minutes, total rebounds, blocks and shooting cover 13 games. Other averages use the category-specific coverage in averageGames, including prior verified coach-entered aggregate samples. Per-32 rates use only individual rows with verified minutes and the corresponding stat; historical aggregate totals for turnovers and fouls include verified coach totals beyond individually displayed rows. Blank fields are not zero. MaxPreps' official Dade final is 76–87 while its coach-entered team point total is 75; the individual line is consistent. The Dec. 21 score remains 68–75 from the prior box-score total pending resolution of the newer 67–75 header.",
   "games": [
+    {
+      "date": "2026-12-22",
+      "opponent": "Dade Christian",
+      "homeAway": "neutral",
+      "status": "final",
+      "result": "L",
+      "teamScore": 76,
+      "oppScore": 87,
+      "statsStatus": "partial",
+      "doubleDouble": true,
+      "pts": 27,
+      "reb": 11,
+      "min": 32,
+      "oreb": 2,
+      "dreb": 9,
+      "ast": 4,
+      "stl": null,
+      "blk": 2,
+      "to": null,
+      "pf": 2,
+      "fgm": 12,
+      "fga": 16,
+      "tpm": 1,
+      "tpa": 3,
+      "ftm": 2,
+      "fta": 3,
+      "twoFgm": 11,
+      "twoFga": 13,
+      "fgPct": 75,
+      "tpPct": 33.3,
+      "ftPct": 66.7,
+      "twoFgPct": 84.6,
+      "pps": 1.7,
+      "afgPct": 78.1,
+      "sourceUrl": "https://www.maxpreps.com/fl/basketball/game/city-of-life-christian-academy-kissimmee-vs-dade-christian-miami/12-22-2026/?c=ce9d6204-c10b-4570-8733-7479103fe8a5&tab=Stats",
+      "verificationNote": "Direct MaxPreps City of Life individual box score verified on 2026-12-26. Steals and turnovers are blank; not treated as zero. Official final is 76–87; the coach-entered team shooting total is 75, but Lenuel's own line is consistent.",
+      "maxPrepsDisplayedPercentages": {
+        "fgPct": 75,
+        "tpPct": 33,
+        "ftPct": 67,
+        "twoFgPct": 85
+      },
+      "miscTotals": {
+        "astTo": null,
+        "stlTo": null,
+        "stlPf": null,
+        "blkPf": 1
+      },
+      "per32": {
+        "pts": 27,
+        "ast": 4,
+        "reb": 11,
+        "stl": null,
+        "blk": 2,
+        "to": null,
+        "pf": 2
+      }
+    },
     {
       "date": "2026-12-21",
       "opponent": "Victory Rock Prep",
@@ -735,6 +793,7 @@
     }
   ],
   "highlights": [
+    "Dec. 22 vs. Dade Christian: 27 points, 11 rebounds, 4 assists and 2 blocks in 32 minutes; 12/16 FG, 1/3 3PT and 2/3 FT (76–87 L), seventh confirmed double-double.",
     "Dec. 21 vs. Victory Rock Prep: 13 points, 9 rebounds, 2 assists and 2 blocks in 28 minutes; 4/16 FG, 1/3 3PT, 4/6 FT (68–75 L).",
     "Dec. 19 vs. Nazareth (NY): 30 points, 4 blocks and 1 offensive rebound in 21 minutes; 13/15 FG and 4/4 FT (78–42 W).",
     "Dec. 18 vs. Wekiva: 20 points, 5 rebounds, 5 blocks, 3 steals and 1 assist in 30 minutes; 7/14 FG, 1/1 3PT and 5/5 FT (44–62 L).",
@@ -749,7 +808,7 @@
     "Dec. 8 at Legacy Charter: 22 points, 9 rebounds and 3 blocks in 30 minutes; 9/12 FG, 1/1 3PT and 3/3 FT (80–60 W).",
     "Dec. 10 at Life Christian Academy: 27 points, 9 rebounds (6 offensive), 2 assists, 2 steals and 1 block in 28 minutes; 11/20 FG, 1/5 3PT and 4/4 FT (81–53 W).",
     "Dec. 11 at Osceola: 16 points, 11 rebounds, 6 blocks and 2 steals; 7/12 FG, 0/2 3PT and 2/6 FT (66–57 W).",
-    "Six confirmed double-doubles and 283 points in 12 games through Dec. 21.",
+    "Seven confirmed double-doubles and 310 points in 13 games through Dec. 22.",
     "District scoring leaderboard snapshot through seven games: No. 1 at 26.9 PPG; eight-game ranking not yet verified."
   ],
   "rankings": {
@@ -891,32 +950,36 @@
     {
       "label": "Dec. 23 district scoring leaderboard — 12-game shooting and points",
       "url": "https://www.maxpreps.com/fl/basketball/26-27/district/1a-district-7/stat-leaders/scoring/ppg/?leagueid=45c9e469-dec7-421f-a8ac-ccab2778519b"
+    },
+    {
+      "label": "Dec. 22 Dade Christian — individual MaxPreps box score",
+      "url": "https://www.maxpreps.com/fl/basketball/game/city-of-life-christian-academy-kissimmee-vs-dade-christian-miami/12-22-2026/?c=ce9d6204-c10b-4570-8733-7479103fe8a5&tab=Stats"
     }
   ],
   "verification": {
     "shooting": {
-      "asOf": "2026-12-23",
-      "basis": "Totals from 12 individual game lines through Dec. 21; district scoring leaderboard corroborates 283 points, 115/190 FG, 8 made 3PT and 45 made FT."
+      "asOf": "2026-12-26",
+      "basis": "Totals from 13 individual game lines through Dec. 22. MaxPreps athlete stats confirms 13 games, 23.8 PPG, 28.9 MPG, 9.8 RPG and 2.8 BPG."
     },
     "otherStats": {
-      "gamesIncluded": 12,
-      "basis": "Dec. 18 Wekiva detailed individual box score and Dec. 21 Victory Rock Prep individual box score verified; category-specific coverage in averageGames, blank fields remain null. Prior verified coach aggregates retained for historical turnovers and fouls."
+      "gamesIncluded": 13,
+      "basis": "Dec. 22 Dade Christian individual line verified Dec. 26; steals and turnovers blank. Category-specific coverage in averageGames; prior verified coach aggregates retained for historical turnovers and fouls. Coach profile averages over all 13 games may differ from verified category-specific averages."
     },
     "sourceLinks": "Athlete profile, team statistics, schedule, and individual game sources are listed above. Eight-game district scoring ranking is not verified.",
     "scoreNote": "Earlier automated MaxPreps recaps contained conflicting 54–49 result. Current final game page and individual box score both show City of Life 62–54 Rockledge and 5–0 record; used current box score.",
-    "latestGameScore": "Dec. 21: MaxPreps confirms a 68–75 neutral-site tournament loss, 10–2 through that game. Dec. 22 Dade Christian final 76–87 (10–3 team-only); individual box score is pending and not included."
+    "latestGameScore": "Dec. 22 official MaxPreps final: 76–87, 10–3, individual box score verified. Team shooting total shows 75, not the official 76. Dec. 21 MaxPreps header now says 67–75 but individual team total and prior source report 68–75; retaining 68–75 pending resolution."
   },
   "per32": {
-    "pts": 26.3,
-    "ast": 2.3,
+    "pts": 26.4,
+    "ast": 2.5,
     "reb": 10.8,
     "stl": 3.1,
-    "blk": 3.3,
+    "blk": 3.1,
     "to": 3.2,
     "pf": 2.2
   },
   "miscTotals": {
-    "astTo": 0.7,
+    "astTo": 0.83,
     "stlTo": 0.97,
     "stlPf": null,
     "blkPf": null
